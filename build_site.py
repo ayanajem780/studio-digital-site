@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Générateur des pages intérieures du site kréova.
+Générateur des pages intérieures du site Azora.
 Usage : python3 build_site.py
 Régénère : services.html, les 16 pages service-*.html, about.html,
 work.html, process.html, contact.html, faq.html.
@@ -39,7 +39,7 @@ def header(active):
         <path d="M5 23C5 15 27 17 27 9" fill="none" class="svg-stroke-green" stroke-width="2.2" stroke-linecap="round"/>
         <circle cx="27" cy="9" r="3" class="svg-fill-pink"/>
       </svg>
-      <span class="brand-name">kréova</span>
+      <span class="brand-name">azora studio</span>
     </a>
 
     <nav class="main-nav" id="mainNav">
@@ -62,7 +62,7 @@ FOOTER = '''<footer class="site-footer">
           <path d="M5 23C5 15 27 17 27 9" fill="none" class="svg-stroke-green" stroke-width="2.2" stroke-linecap="round"/>
           <circle cx="27" cy="9" r="3" class="svg-fill-pink"/>
         </svg>
-        <span class="brand-name">kréova</span>
+        <span class="brand-name">azora studio</span>
       </a>
       <p class="footer-tagline">Agence de marketing, branding et création digitale basée à Agadir — 16 expertises, un seul interlocuteur, une stratégie cohérente du positionnement jusqu'à la croissance.</p>
     </div>
@@ -88,7 +88,7 @@ FOOTER = '''<footer class="site-footer">
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>&copy; <span id="year"></span> kréova. Tous droits réservés.</p>
+    <p>&copy; <span id="year"></span> Azora Studio. Tous droits réservés.</p>
   </div>
 </footer>
 
@@ -107,6 +107,8 @@ def page(title, description, canonical, active_nav, body, extra_head=""):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="assets/images/azora-favicon.svg">
+<meta name="theme-color" content="#060A26">
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="canonical" href="https://studio-digital-site.vercel.app/{canonical}">
@@ -114,7 +116,7 @@ def page(title, description, canonical, active_nav, body, extra_head=""):
 <!-- Fonts -->
 {FONTS_LINK}
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=azora1">
 {extra_head}</head>
 <body>
 
@@ -173,7 +175,7 @@ SERVICES = [
             "Une trajectoire de croissance mesurable, pas un coup ponctuel",
         ],
         cta="Construire votre stratégie",
-        meta="Stratégie marketing à Agadir et au Maroc : positionnement, cible, acquisition et plan de croissance construits par kréova.",
+        meta="Stratégie marketing à Agadir et au Maroc : positionnement, cible, acquisition et plan de croissance construits par Azora.",
     ),
     dict(
         num="02", slug="branding-identity", title="Branding & Identity",
@@ -193,7 +195,7 @@ SERVICES = [
             "Une base solide pour toute future création — site, publicité, contenu",
         ],
         cta="Construire votre identité",
-        meta="Branding et identité visuelle à Agadir : logo, charte graphique, direction artistique et brand guidelines par kréova.",
+        meta="Branding et identité visuelle à Agadir : logo, charte graphique, direction artistique et brand guidelines par Azora.",
     ),
     dict(
         num="03", slug="web-design-development", title="Web Design & Development",
@@ -213,7 +215,7 @@ SERVICES = [
             "Une base technique propre, évolutive et facile à maintenir",
         ],
         cta="Lancer votre site",
-        meta="Création de sites web à Agadir : UX/UI, landing pages, sites vitrines et e-commerce responsives par kréova.",
+        meta="Création de sites web à Agadir : UX/UI, landing pages, sites vitrines et e-commerce responsives par Azora.",
     ),
     dict(
         num="04", slug="social-media-management", title="Social Media Management",
@@ -233,7 +235,7 @@ SERVICES = [
             "Des données claires pour ajuster la stratégie chaque mois",
         ],
         cta="Gérer vos réseaux",
-        meta="Gestion des réseaux sociaux à Agadir : stratégie, calendrier éditorial, community management et reporting par kréova.",
+        meta="Gestion des réseaux sociaux à Agadir : stratégie, calendrier éditorial, community management et reporting par Azora.",
     ),
     dict(
         num="05", slug="content-creation", title="Content Creation",
@@ -253,7 +255,7 @@ SERVICES = [
             "Moins de temps passé à improviser, plus de temps à décider",
         ],
         cta="Créer vos contenus",
-        meta="Création de contenu digital à Agadir : visuels, carrousels, rédaction et concepts créatifs par kréova.",
+        meta="Création de contenu digital à Agadir : visuels, carrousels, rédaction et concepts créatifs par Azora.",
     ),
     dict(
         num="06", slug="photography", title="Photography",
@@ -273,7 +275,7 @@ SERVICES = [
             "Une image de marque perçue comme sérieuse et établie",
         ],
         cta="Réserver un shooting",
-        meta="Photographie professionnelle à Agadir : produit, corporate, lifestyle et événementiel par kréova.",
+        meta="Photographie professionnelle à Agadir : produit, corporate, lifestyle et événementiel par Azora.",
     ),
     dict(
         num="07", slug="videography-video-editing", title="Videography & Video Editing",
@@ -293,7 +295,7 @@ SERVICES = [
             "Un contenu réutilisable en publicité, sur le site et en interne",
         ],
         cta="Produire votre vidéo",
-        meta="Vidéographie et montage vidéo à Agadir : publicités, corporate, Reels et TikTok par kréova.",
+        meta="Vidéographie et montage vidéo à Agadir : publicités, corporate, Reels et TikTok par Azora.",
     ),
     dict(
         num="08", slug="advertising-paid-media", title="Advertising & Paid Media",
@@ -313,7 +315,7 @@ SERVICES = [
             "Une génération de leads ou de ventes mesurable",
         ],
         cta="Lancer vos campagnes",
-        meta="Publicité digitale à Agadir : Meta Ads, Google Ads et TikTok Ads gérés par kréova pour générer des conversions.",
+        meta="Publicité digitale à Agadir : Meta Ads, Google Ads et TikTok Ads gérés par Azora pour générer des conversions.",
     ),
     dict(
         num="09", slug="media-buying", title="Media Buying",
@@ -333,7 +335,7 @@ SERVICES = [
             "Une performance suivie canal par canal, en continu",
         ],
         cta="Optimiser votre budget média",
-        meta="Media buying à Agadir : planification, achat d'espace publicitaire et optimisation des audiences par kréova.",
+        meta="Media buying à Agadir : planification, achat d'espace publicitaire et optimisation des audiences par Azora.",
     ),
     dict(
         num="10", slug="seo-web-visibility", title="SEO & Web Visibility",
@@ -353,7 +355,7 @@ SERVICES = [
             "Une présence locale renforcée à Agadir et au Maroc",
         ],
         cta="Améliorer votre visibilité",
-        meta="SEO et visibilité web à Agadir : référencement technique, local et de contenu par kréova.",
+        meta="SEO et visibilité web à Agadir : référencement technique, local et de contenu par Azora.",
     ),
     dict(
         num="11", slug="copywriting", title="Copywriting",
@@ -373,7 +375,7 @@ SERVICES = [
             "Une voix de marque reconnaissable, quel que soit le format",
         ],
         cta="Écrire vos messages",
-        meta="Copywriting à Agadir : textes publicitaires, pages de vente et storytelling de marque par kréova.",
+        meta="Copywriting à Agadir : textes publicitaires, pages de vente et storytelling de marque par Azora.",
     ),
     dict(
         num="12", slug="lead-generation-sales", title="Lead Generation & Sales",
@@ -393,7 +395,7 @@ SERVICES = [
             "Une visibilité claire sur le coût d'acquisition de chaque client",
         ],
         cta="Générer des leads",
-        meta="Génération de leads et aide à la vente à Agadir : tunnels de conversion et CRM par kréova.",
+        meta="Génération de leads et aide à la vente à Agadir : tunnels de conversion et CRM par Azora.",
     ),
     dict(
         num="13", slug="creative-direction", title="Creative Direction",
@@ -413,7 +415,7 @@ SERVICES = [
             "Une direction claire pour chaque nouvelle initiative créative",
         ],
         cta="Cadrer votre direction créative",
-        meta="Direction artistique et direction créative à Agadir : concepts de campagne et supervision créative par kréova.",
+        meta="Direction artistique et direction créative à Agadir : concepts de campagne et supervision créative par Azora.",
     ),
     dict(
         num="14", slug="influencer-marketing", title="Influencer Marketing",
@@ -433,7 +435,7 @@ SERVICES = [
             "Une lecture claire du retour de chaque collaboration",
         ],
         cta="Lancer une campagne d'influence",
-        meta="Marketing d'influence à Agadir : sélection de profils, briefs et suivi de campagnes par kréova.",
+        meta="Marketing d'influence à Agadir : sélection de profils, briefs et suivi de campagnes par Azora.",
     ),
     dict(
         num="15", slug="analytics-performance", title="Analytics & Performance",
@@ -453,7 +455,7 @@ SERVICES = [
             "Une amélioration continue, pas des décisions au hasard",
         ],
         cta="Analyser votre performance",
-        meta="Analytics et suivi de performance à Agadir : tracking, KPI et reporting par kréova.",
+        meta="Analytics et suivi de performance à Agadir : tracking, KPI et reporting par Azora.",
     ),
     dict(
         num="16", slug="corporate-communication", title="Corporate Communication",
@@ -473,7 +475,7 @@ SERVICES = [
             "Une image institutionnelle à la hauteur de vos ambitions",
         ],
         cta="Structurer votre communication",
-        meta="Communication corporate à Agadir : pitch decks, brochures et communication institutionnelle par kréova.",
+        meta="Communication corporate à Agadir : pitch decks, brochures et communication institutionnelle par Azora.",
     ),
 ]
 
@@ -545,7 +547,7 @@ def render_service_page(s):
   </div>
 </section>'''
     return page(
-        title=f'{s["title"]} — kréova, agence à Agadir',
+        title=f'{s["title"]} — Azora, agence à Agadir',
         description=s["meta"],
         canonical=f'service-{s["slug"]}.html',
         active_nav="services.html",
@@ -560,7 +562,7 @@ def render_services_hub():
         cards.append(f'''      <li class="kv-circle kv-circle--{tones[i % 5]}" data-reveal>
         <a href="service-{s["slug"]}.html">
           <span class="kv-circle-pix" aria-hidden="true"></span>
-          <span class="kv-circle-label">kréova · {i + 1:02d}</span>
+          <span class="kv-circle-label">Azora · {i + 1:02d}</span>
           <span class="kv-circle-name">{s["title"]}</span>
         </a>
       </li>''')
@@ -586,8 +588,8 @@ def render_services_hub():
   </div>
 </section>'''
     return page(
-        title="Services — Marketing, branding, création digitale | kréova",
-        description="Les 16 expertises de kréova : stratégie marketing, branding, web design, réseaux sociaux, publicité, SEO, vidéo, photographie et plus, pour les marques au Maroc.",
+        title="Services — Marketing, branding, création digitale | Azora Studio",
+        description="Les 16 expertises d’Azora : stratégie marketing, branding, web design, réseaux sociaux, publicité, SEO, vidéo, photographie et plus, pour les marques au Maroc.",
         canonical="services.html",
         active_nav="services.html",
         body=body,
@@ -596,9 +598,9 @@ def render_services_hub():
 
 def render_about():
     body = f'''{page_hero(
-        "About kréova",
+        "About Azora",
         "Une agence construite pour que vos décisions de marque cessent d'être dispersées.",
-        "kréova est née d'un constat simple : les entreprises qui grandissent au Maroc jonglent trop souvent entre un designer, un community manager, un développeur et une agence média — sans qu'aucun ne voie l'ensemble. Nous existons pour être ce point de vue d'ensemble.",
+        "Azora est née d'un constat simple : les entreprises qui grandissent au Maroc jonglent trop souvent entre un designer, un community manager, un développeur et une agence média — sans qu'aucun ne voie l'ensemble. Nous existons pour être ce point de vue d'ensemble.",
     )}
 
 <section class="split-section">
@@ -606,7 +608,7 @@ def render_about():
     <div data-reveal>
       <p class="section-kicker section-kicker--num"><span>01</span> Qui nous sommes</p>
       <h2 class="split-grid-title">Une agence de marketing, branding et création digitale</h2>
-      <p>kréova accompagne des entrepreneurs, des marques en croissance et des PME marocaines qui veulent construire une présence de marque cohérente — du positionnement stratégique jusqu'à l'acquisition de clients. Nous intégrons 16 expertises sous un même toit pour qu'aucune décision créative ne contredise une décision marketing, et inversement.</p>
+      <p>Azora accompagne des entrepreneurs, des marques en croissance et des PME marocaines qui veulent construire une présence de marque cohérente — du positionnement stratégique jusqu'à l'acquisition de clients. Nous intégrons 16 expertises sous un même toit pour qu'aucune décision créative ne contredise une décision marketing, et inversement.</p>
     </div>
     <div data-reveal>
       <p class="section-kicker section-kicker--num"><span>02</span> Notre vision</p>
@@ -626,7 +628,7 @@ def render_about():
     <div data-reveal>
       <p class="section-kicker section-kicker--num"><span>04</span> Notre ambition</p>
       <h2 class="split-grid-title">Devenir la référence des marques ambitieuses à Agadir et au-delà</h2>
-      <p>Nous construisons kréova projet après projet, avec l'objectif de devenir l'agence de référence pour toute entreprise marocaine qui refuse de traiter son image comme une case à cocher.</p>
+      <p>Nous construisons Azora projet après projet, avec l'objectif de devenir l'agence de référence pour toute entreprise marocaine qui refuse de traiter son image comme une case à cocher.</p>
     </div>
   </div>
 </section>
@@ -671,9 +673,9 @@ def render_about():
       <a href="process.html" class="portfolio-see-all portfolio-see-all--light" style="margin-top:8px;">Voir notre méthode en détail <span aria-hidden="true">→</span></a>
     </div>
     <div data-reveal>
-      <p class="section-kicker section-kicker--num section-kicker--light"><span>07</span> Pourquoi kréova existe</p>
+      <p class="section-kicker section-kicker--num section-kicker--light"><span>07</span> Pourquoi Azora existe</p>
       <h2 class="split-grid-title">Parce que la dispersion coûte plus cher que la coordination</h2>
-      <p>Chaque prestataire supplémentaire ajoute un point de friction : un brief à répéter, une charte à réexpliquer, une priorité à réaligner. kréova existe pour retirer cette friction et remettre la marque, pas les prestataires, au centre des décisions.</p>
+      <p>Chaque prestataire supplémentaire ajoute un point de friction : un brief à répéter, une charte à réexpliquer, une priorité à réaligner. Azora existe pour retirer cette friction et remettre la marque, pas les prestataires, au centre des décisions.</p>
     </div>
   </div>
 </section>
@@ -685,8 +687,8 @@ def render_about():
   </div>
 </section>'''
     return page(
-        title="About — Qui nous sommes | kréova, agence à Agadir",
-        description="Découvrez kréova : notre vision, notre mission, nos valeurs et notre approche pour construire des marques cohérentes au Maroc, du positionnement à la croissance.",
+        title="About — Qui nous sommes | Azora Studio, agence à Agadir",
+        description="Découvrez Azora : notre vision, notre mission, nos valeurs et notre approche pour construire des marques cohérentes au Maroc, du positionnement à la croissance.",
         canonical="about.html",
         active_nav="about.html",
         body=body,
@@ -752,8 +754,8 @@ def render_process():
   </div>
 </section>'''
     return page(
-        title="Process — Notre méthode de travail | kréova",
-        description="Discover, Strategize, Create, Launch, Optimize, Grow : découvrez le processus en six étapes de kréova pour construire et développer votre marque.",
+        title="Process — Notre méthode de travail | Azora Studio",
+        description="Discover, Strategize, Create, Launch, Optimize, Grow : découvrez le processus en six étapes d’Azora pour construire et développer votre marque.",
         canonical="process.html",
         active_nav="process.html",
         body=body,
@@ -780,7 +782,7 @@ def render_work():
 
     body = f'''{page_hero(
         "Work",
-        "Branding with kréova",
+        "Branding with Azora",
         "Notre portfolio commence là où commence toute marque forte : par une identité claire, cohérente et pensée pour durer.",
     )}
 
@@ -793,12 +795,12 @@ def render_work():
     <div class="branding-intro-text" data-reveal>
       <p>Le branding, c'est l'ensemble de ce qui rend une marque reconnaissable et désirable&nbsp;: son nom, son logo, ses couleurs, sa typographie, son ton et les émotions qu'elle provoque à chaque contact avec un client.</p>
       <p>Une marque bien construite inspire confiance avant même le premier échange, se distingue de la concurrence et justifie sa valeur. C'est la base sur laquelle reposent votre site, vos réseaux sociaux et vos campagnes.</p>
-      <p>Chez kréova, nous partons de votre stratégie pour créer une identité visuelle cohérente, déclinée sur tous vos supports — <em>strategy behind every pixel</em>.</p>
+      <p>Chez Azora, nous partons de votre stratégie pour créer une identité visuelle cohérente, déclinée sur tous vos supports — <em>strategy behind every pixel</em>.</p>
     </div>
   </div>
   <div class="container">
     <figure class="branding-visual" data-reveal>
-      <img src="assets/images/branding-with-kreova.jpg" width="730" height="410" alt="Branding with kréova — moodboard d'identité visuelle" loading="lazy" decoding="async">
+      <img src="assets/images/branding-with-kreova.jpg" width="730" height="410" alt="Branding with Azora — moodboard d'identité visuelle" loading="lazy" decoding="async">
     </figure>
   </div>
 </section>
@@ -845,8 +847,8 @@ def render_work():
   </div>
 </section>'''
     return page(
-        title="Work — Portfolio | kréova, agence à Agadir",
-        description="Le portfolio kréova : branding, sites web, réseaux sociaux, photographie, vidéo et publicité — projets réels, contexte, stratégie et résultats.",
+        title="Work — Portfolio | Azora Studio, agence à Agadir",
+        description="Le portfolio Azora : branding, sites web, réseaux sociaux, photographie, vidéo et publicité — projets réels, contexte, stratégie et résultats.",
         canonical="work.html",
         active_nav="work.html",
         body=body,
@@ -939,8 +941,8 @@ def render_contact():
   </div>
 </section>'''
     return page(
-        title="Contact — Démarrer un projet | kréova",
-        description="Contactez kréova pour votre projet de marketing, branding ou création digitale à Agadir. Premier échange gratuit, réponse sous 24h ouvrées.",
+        title="Contact — Démarrer un projet | Azora Studio",
+        description="Contactez Azora pour votre projet de marketing, branding ou création digitale à Agadir. Premier échange gratuit, réponse sous 24h ouvrées.",
         canonical="contact.html",
         active_nav="",
         body=body,
@@ -950,7 +952,7 @@ def render_contact():
 def render_faq():
     groups = [
         ("Nos services", [
-            ("Quels services propose kréova ?",
+            ("Quels services propose Azora ?",
              "16 expertises couvrant la stratégie marketing, le branding, le web design, les réseaux sociaux, la production de contenu (photo, vidéo, copywriting), la publicité, le SEO, la génération de leads et la communication corporate. Chaque service est disponible seul ou combiné."),
             ("Dois-je prendre tous les services, ou puis-je en choisir un seul ?",
              "Vous pouvez démarrer avec une seule expertise — un site, un branding, une gestion de réseaux sociaux — et l'étendre ensuite. Beaucoup de clients commencent petit et élargissent une fois les premiers résultats visibles."),
@@ -962,7 +964,7 @@ def render_faq():
              "Selon la charge en cours et la nature du projet, oui. Précisez votre contrainte de délai dès le premier échange pour que nous évaluions sa faisabilité."),
         ]),
         ("Budgets", [
-            ("Combien coûte un projet avec kréova ?",
+            ("Combien coûte un projet avec Azora ?",
              "Chaque devis est établi sur mesure selon le périmètre réel — un site simple et une stratégie d'acquisition complète n'ont pas le même coût. Le premier échange, pour cadrer votre besoin, est toujours gratuit."),
             ("Peut-on démarrer avec un budget limité ?",
              "Oui. Notre formule Foundation est conçue pour poser des bases solides avec un budget maîtrisé, avec la possibilité de monter en puissance ensuite."),
@@ -1002,7 +1004,7 @@ def render_faq():
         ("Fonctionnement de l'agence", [
             ("Combien de personnes travaillent sur mon projet ?",
              "Cela dépend du périmètre : certains projets sont pilotés par un interlocuteur unique mobilisant les expertises nécessaires, d'autres impliquent plusieurs pôles en parallèle. Dans tous les cas, un seul point de contact centralise le suivi."),
-            ("Comment démarrer un projet avec kréova ?",
+            ("Comment démarrer un projet avec Azora ?",
              "Remplissez le formulaire de la page Contact ou écrivez-nous sur WhatsApp. Nous revenons vers vous sous 24h ouvrées pour cadrer votre besoin et proposer une première direction."),
         ]),
     ]
@@ -1049,8 +1051,8 @@ def render_faq():
   </div>
 </section>'''
     return page(
-        title="FAQ — Questions fréquentes | kréova",
-        description="Toutes les réponses sur nos services, délais, budgets, projets sur mesure et fonctionnement, pour bien démarrer votre projet avec kréova.",
+        title="FAQ — Questions fréquentes | Azora Studio",
+        description="Toutes les réponses sur nos services, délais, budgets, projets sur mesure et fonctionnement, pour bien démarrer votre projet avec Azora.",
         canonical="faq.html",
         active_nav="faq.html",
         body=body,

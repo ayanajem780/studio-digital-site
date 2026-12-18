@@ -2660,7 +2660,7 @@ a.portfolio-card{ display: block; color: inherit; text-decoration: none; cursor:
   display: block;
   width: 50px;
   height: 50px;
-  background: url("assets/images/kreova-icon.svg") center / contain no-repeat;
+  background: url("assets/images/azora-icon.svg") center / contain no-repeat;
 }
 /* menu ☰ en foncé */
 .site-header .nav-toggle span{ background: #2B2B3A; }
@@ -3687,33 +3687,33 @@ h1, h2, h3,
    Pour revenir au fond blanc : supprimer ce bloc.
    ================================================================= */
 :root{
-  --bg: #000000;
-  --bg-alt: #000000;
+  --bg: #060A26;
+  --bg-alt: #060A26;
   --ink: #F5F4F1;
   --ink-soft: #B4B6BC;
   --ink-faint: #85878D;
   --green: #F5F4F1;          /* boutons/liens « gris » → clairs sur noir */
   --green-dark: #FFFFFF;
   --green-light: #1A1B1E;
-  --card-dark: #111214;
+  --card-dark: #0E1442;
   --line-dark: rgba(255,255,255,0.12);
 }
-html, body{ background: #000; color: var(--ink); }
+html, body{ background: #060A26; color: var(--ink); }
 
 /* Barre du haut + menu */
-.site-header{ background: #000; border-bottom: 1px solid var(--line-dark); }
+.site-header{ background: #060A26; border-bottom: 1px solid var(--line-dark); }
 .site-header.is-scrolled{ box-shadow: 0 12px 30px -20px rgba(0,0,0,0.9); }
 .site-header .header-inner::before{ color: rgba(255,255,255,0.55); }
-.site-header .brand{ background-image: url("assets/images/kreova-icon-white.svg"); }
+.site-header .brand{ background-image: url("assets/images/azora-icon-white.svg"); }
 .site-header .nav-toggle span{ background: #F5F4F1; }
-.site-header .main-nav{ background: #111214; border: 1px solid var(--line-dark); box-shadow: 0 30px 60px -25px rgba(0,0,0,0.9); }
+.site-header .main-nav{ background: #0E1442; border: 1px solid var(--line-dark); box-shadow: 0 30px 60px -25px rgba(0,0,0,0.9); }
 .site-header .nav-link{ color: rgba(255,255,255,0.72); border-bottom-color: var(--line-dark); }
 .site-header .nav-link:hover{ color: #fff; }
 
 /* Sections : toutes sur fond noir */
 .video-hero, .hero-premium, .page-hero, .scrolly, .method, .brief,
 .split-section--dark, .split-section--alt, .cta-banner, .transition,
-.portfolio, .why, .services, .pricing, .site-footer{ background: #000; color: var(--ink); }
+.portfolio, .why, .services, .pricing, .site-footer{ background: #060A26; color: var(--ink); }
 .page-hero, .method, .brief, .split-section--dark, .cta-banner{ border-color: var(--line-dark); }
 .site-footer{ border-top: 1px solid var(--line-dark); }
 .footer-inner, .footer-bottom{ border-color: var(--line-dark); }
@@ -3735,7 +3735,7 @@ html, body{ background: #000; color: var(--ink); }
 .btn--ghost{ border-color: rgba(255,255,255,0.4); color: #F5F4F1; }
 
 /* Formulaires */
-input, select, textarea{ background: #111214; color: #F5F4F1; border-color: var(--line-dark); }
+input, select, textarea{ background: #0E1442; color: #F5F4F1; border-color: var(--line-dark); }
 input::placeholder, textarea::placeholder{ color: #85878D; }
 
 /* Thème noir — textes qui étaient foncés en dur */
@@ -3758,7 +3758,7 @@ input::placeholder, textarea::placeholder{ color: #85878D; }
   margin-top: calc(var(--section-pad) * -0.35);
   margin-bottom: clamp(36px, 5vw, 72px);
   padding: 12px 0;
-  background: #0B0C0E;
+  background: #0A1036;
 }
 .photo-band-track{
   display: flex;
@@ -3782,14 +3782,14 @@ input::placeholder, textarea::placeholder{ color: #85878D; }
 /* =================================================================
    PAGE PHOTOGRAPHIE — 3 albums (Artisania, Selenite Deco, Insolance)
    ================================================================= */
-.ph-page{ background: #000; color: #F5F4F1; }
+.ph-page{ background: #060A26; color: #F5F4F1; }
 .ph-hero{ padding: calc(var(--header-h, 85px) + clamp(48px, 7vw, 100px)) 0 clamp(32px, 4vw, 56px); }
 .ph-title{ font-family: var(--font-display); font-weight: 400; font-size: clamp(44px, 6vw, 88px); line-height: 1.02; letter-spacing: -0.03em; margin: 12px 0 18px; }
 .ph-lead{ max-width: 52ch; color: #B4B6BC; font-size: 17px; }
 .ph-albums-wrap{ padding-bottom: clamp(56px, 7vw, 110px); scroll-margin-top: 100px; }
 .ph-albums{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .ph-album{ display: block; color: inherit; text-decoration: none; }
-.ph-album-img{ aspect-ratio: 4 / 3; overflow: hidden; border-radius: 4px; background: #111214; }
+.ph-album-img{ aspect-ratio: 4 / 3; overflow: hidden; border-radius: 4px; background: #0E1442; }
 .ph-album-img img{ width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease); }
 .ph-album:hover .ph-album-img img{ transform: scale(1.05); }
 .ph-album-kicker{ margin: 18px 0 8px; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #85878D; }
@@ -3803,7 +3803,7 @@ input::placeholder, textarea::placeholder{ color: #85878D; }
 .ph-gallery-title{ font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.05; margin: 0 0 12px; }
 .ph-gallery-desc{ max-width: 56ch; color: #B4B6BC; margin: 0; }
 .ph-grid{ columns: 3 280px; column-gap: 12px; }
-.ph-item{ display: block; margin: 0 0 12px; break-inside: avoid; overflow: hidden; border-radius: 4px; background: #111214; cursor: zoom-in; }
+.ph-item{ display: block; margin: 0 0 12px; break-inside: avoid; overflow: hidden; border-radius: 4px; background: #0E1442; cursor: zoom-in; }
 .ph-item img{ display: block; width: 100%; height: auto; transition: transform .6s var(--ease), opacity .3s; }
 .ph-item:hover img{ transform: scale(1.03); opacity: .92; }
 .ph-back{ display: inline-block; margin-top: 24px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #85878D; }
@@ -3833,7 +3833,7 @@ input::placeholder, textarea::placeholder{ color: #85878D; }
 .shelf__item--info-strong .shelf__info{ background: linear-gradient(to top, rgba(8,8,12,.94) 0%, rgba(8,8,12,.78) 45%, rgba(8,8,12,0) 100%); padding-top: clamp(90px, 12vw, 170px); }
 
 /* Pied de page : nouvelle icône kréova (pixels) à la place de l'ancien trait + point */
-.footer-brand .brand::before{ background: url("assets/images/kreova-icon-white.svg") center / contain no-repeat; width: 30px; height: 30px; }
+.footer-brand .brand::before{ background: url("assets/images/azora-icon-white.svg") center / contain no-repeat; width: 30px; height: 30px; }
 
 
 /* =================================================================
@@ -3893,7 +3893,7 @@ input::placeholder, textarea::placeholder{ color: #85878D; }
 .nav-bar{
   position: fixed; left: 0; bottom: 0; width: min(460px, 100vw); height: 60px;
   display: flex; align-items: center; justify-content: space-around;
-  background: #000; color: rgba(255,255,255,.75);
+  background: #060A26; color: rgba(255,255,255,.75);
   transform: translateX(-102%); transition: transform .55s cubic-bezier(.65,0,.2,1);
 }
 .main-nav.is-open .nav-bar{ transform: none; }
@@ -3968,3 +3968,17 @@ h1 em, h2 em, h3 em{ font-style: normal; }
 .ig-accounts__name{ display: block; font-size: 14px; color: var(--ink-soft); margin-top: 2px; }
 @media (max-width: 900px){ .ig-accounts{ grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px){ .ig-accounts{ gap: 14px; } .ig-accounts__phone{ padding: 5px; border-radius: 22px; } .ig-accounts__phone img{ border-radius: 18px; } .ig-accounts__name{ font-size: 12px; } }
+
+/* =================================================================
+   IDENTITÉ AZORA STUDIO — logo horizontal (ronds + « azora studio »)
+   Bleu nuit #060A26 · bleu #4B5BFF · citron #C8F45A · blanc cassé #F5F4F1
+   ================================================================= */
+.site-header .brand{
+  width: 200px; height: 24px;
+  background: url("assets/images/azora-logo-white.svg") center / contain no-repeat;
+}
+@media (max-width: 900px){
+  .site-header .brand{ width: 160px; height: 20px; }
+}
+.footer-brand .brand::before{ background-image: url("assets/images/azora-icon-white.svg"); }
+.footer-brand .brand-name{ font-family: var(--font-body); font-weight: 600; letter-spacing: .02em; }

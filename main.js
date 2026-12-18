@@ -181,7 +181,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-/* ===== kréova : formulaire -> WhatsApp ===== */
+/* ===== Azora : formulaire -> WhatsApp ===== */
 (function(){
   var WA_NUMBER = "212660147345"; // <-- ton numéro WhatsApp (sans + ni espaces)
   var wa = document.getElementById("kvWa");
@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
   form.addEventListener("submit", function(e){
     e.preventDefault();
     var f = form.elements;
-    var msg = "Bonjour kréova, je souhaite parler de mon projet.\n\n" +
+    var msg = "Bonjour Azora, je souhaite parler de mon projet.\n\n" +
       "Nom : " + f.name.value + "\n" +
       "E-mail : " + f.email.value + "\n" +
       (f.phone.value ? "Téléphone : " + f.code.value + " " + f.phone.value + "\n" : "") +
@@ -202,7 +202,7 @@ document.addEventListener("DOMContentLoaded", () => {
 })();
 
 
-/* ===== kréova : story, logo N&B -> couleur (toucher / survol / défilement mobile) ===== */
+/* ===== Azora : story, logo N&B -> couleur (toucher / survol / défilement mobile) ===== */
 (function(){
   var media = document.getElementById("kvStoryMedia");
   if (!media) return;

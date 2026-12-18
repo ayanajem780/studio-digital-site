@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140">
+<g transform="translate(0 -2.5) scale(0.44)">
+<g>
+<circle cx="40" cy="100" r="36" fill="none" stroke="#F5F4F1" stroke-width="5" opacity=".5"/>
+<circle cx="131" cy="100" r="38" fill="#4B5BFF"/>
+<circle cx="222" cy="100" r="36" fill="none" stroke="#F5F4F1" stroke-width="5" opacity=".5"/>
+<circle cx="40" cy="191" r="38" fill="#F5F4F1"/><circle cx="131" cy="191" r="38" fill="#F5F4F1"/><circle cx="222" cy="191" r="38" fill="#F5F4F1"/>
+<circle cx="40" cy="282" r="38" fill="#F5F4F1"/>
+<circle cx="131" cy="282" r="36" fill="none" stroke="#F5F4F1" stroke-width="5" opacity=".5"/>
+<circle cx="222" cy="282" r="38" fill="#F5F4F1"/>
+<circle cx="291" cy="28" r="17" fill="#C8F45A"/>
+</g>
+</g>
+<g transform="translate(180 38)">
+<g fill="#F5F4F1" fill-rule="evenodd">
+<path d="M50,0H150V100H50A50,50 0 0 1 50,0ZM50,30H120V70H50A20,20 0 0 1 50,30Z"/>
+<path transform="translate(172 0)" d="M0,0H120V28L48,72H120V100H0V72L72,28H0Z"/>
+<path transform="translate(314 0)" d="M50,0H100A50,50 0 0 1 100,100H50A50,50 0 0 1 50,0ZM50,30H100A20,20 0 0 1 100,70H50A20,20 0 0 1 50,30Z"/>
+<path transform="translate(486 0)" d="M0,100V50A50,50 0 0 1 50,0H100V30H50A20,20 0 0 0 30,50V100Z"/>
+<path transform="translate(608 0)" d="M50,0H150V100H50A50,50 0 0 1 50,0ZM50,30H120V70H50A20,20 0 0 1 50,30Z"/>
+</g>
+</g>
+<text x="960" y="138" font-family="Avenir Next, Avenir, Nunito Sans, Helvetica Neue, Arial, sans-serif" font-weight="300" font-size="74" fill="#F5F4F1">studio</text>
+</svg>
