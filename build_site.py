@@ -21,6 +21,7 @@ NAV_ITEMS = [
     ("about.html", "About"),
     ("services.html", "Services"),
     ("work.html", "Work"),
+    ("index.html#crm", "CRM"),
     ("process.html", "Process"),
     ("faq.html", "FAQ"),
 ]
@@ -98,7 +99,7 @@ FOOTER = '''<footer class="site-footer">
   <a href="contact.html" class="mobile-cta mobile-cta--primary">Start a Project</a>
 </div>
 
-<script src="./main.js" defer></script>'''
+<script src="./main.js?v=azora2" defer></script>'''
 
 
 def page(title, description, canonical, active_nav, body, extra_head=""):
@@ -116,7 +117,7 @@ def page(title, description, canonical, active_nav, body, extra_head=""):
 <!-- Fonts -->
 {FONTS_LINK}
 
-<link rel="stylesheet" href="styles.css?v=azora1">
+<link rel="stylesheet" href="styles.css?v=azora2">
 {extra_head}</head>
 <body>
 

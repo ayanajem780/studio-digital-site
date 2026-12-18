@@ -215,3 +215,27 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 })();
 
+
+/* CRM — onglets de la vitrine */
+(function(){
+  const root = document.querySelector('[data-crm]');
+  if (!root) return;
+  const tabs = [...root.querySelectorAll('.crm-tab')];
+  const show = (tab) => {
+    tabs.forEach(t => {
+      const on = t === tab, panel = document.getElementById(t.getAttribute('aria-controls'));
+      t.classList.toggle('is-active', on); t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      if (panel){ panel.hidden = !on; panel.classList.toggle('is-active', on); }
+    });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      const n = tabs[(i + (e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      show(n); n.focus();
+    });
+  });
+})();

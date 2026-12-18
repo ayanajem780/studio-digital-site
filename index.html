@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css?v=azora1">
+<link rel="stylesheet" href="styles.css?v=azora2">
 </head>
 <body>
 
@@ -36,6 +36,7 @@
       <a href="about.html" class="nav-link">About</a>
       <a href="services.html" class="nav-link">Services</a>
       <a href="work.html" class="nav-link">Work</a>
+      <a href="index.html#crm" class="nav-link">CRM</a>
       <a href="process.html" class="nav-link">Process</a>
       <a href="faq.html" class="nav-link">FAQ</a>
       <a href="contact.html" class="btn btn--primary btn--small">Start a Project</a>
@@ -212,6 +213,70 @@
     </div>
 
     <a href="work.html" class="portfolio-see-all">Voir tout le portfolio <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- CRM — outils sur mesure (captures avec données d'exemple) -->
+<!-- ============================================= -->
+<section class="crm" id="crm">
+  <div class="crm-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="section-kicker">CRM</p>
+      <h2 class="section-title">Des CRM sur mesure, pensés pour la façon dont votre équipe travaille.</h2>
+      <p class="section-desc">Pas de logiciel générique à dompter&nbsp;: nous concevons l'outil autour de vos vrais rituels. Tâches, deals, tournages, matériel, prévenance des espaces&nbsp;: tout tient dans un seul écran.</p>
+    </div>
+
+    <div class="crm-stage" data-crm data-reveal>
+      <div class="crm-tabs" role="tablist" aria-label="Exemples de CRM">
+        <button class="crm-tab is-active" type="button" role="tab" id="crm-tab-1" aria-controls="crm-panel-1" aria-selected="true">
+          <span class="crm-tab__num">01</span>
+          <span class="crm-tab__body">
+            <span class="crm-tab__name">CRM Azora</span>
+            <span class="crm-tab__desc">Tâches, contacts, pipeline de deals, emploi du temps et analytics de l'agence.</span>
+            <span class="crm-tab__tags"><i>Tâches</i><i>Pipeline</i><i>Équipe</i></span>
+          </span>
+        </button>
+        <button class="crm-tab" type="button" role="tab" id="crm-tab-2" aria-controls="crm-panel-2" aria-selected="false">
+          <span class="crm-tab__num">02</span>
+          <span class="crm-tab__body">
+            <span class="crm-tab__name">CRM Moov Up</span>
+            <span class="crm-tab__desc">L'équipe marketing d'un complexe sportif planifie ses tournages, ses plans et son matériel.</span>
+            <span class="crm-tab__tags"><i>Tournages</i><i>WhatsApp</i><i>Matériel</i></span>
+          </span>
+        </button>
+      </div>
+
+      <div class="crm-panels">
+        <div class="crm-panel is-active" role="tabpanel" id="crm-panel-1" aria-labelledby="crm-tab-1">
+          <div class="crm-window crm-window--back" aria-hidden="true">
+            <div class="crm-window__bar"><i></i><i></i><i></i></div>
+            <div class="crm-window__view"><img src="assets/images/crm/azora-dashboard.jpg" width="1440" height="1500" alt="" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="crm-window">
+            <div class="crm-window__bar"><i></i><i></i><i></i><span class="crm-window__url">crm · azora / tâches</span></div>
+            <div class="crm-window__view"><img class="crm-pan" style="--pan:-50%" src="assets/images/crm/azora-taches.jpg" width="1440" height="1800" alt="CRM Azora, page Tâches : tâches en retard, du jour et sous-tâches cochables (données d'exemple)" loading="lazy" decoding="async"></div>
+          </div>
+          <span class="crm-chip crm-chip--a"><b>12 000 MAD</b> gagnés ce mois</span>
+          <span class="crm-chip crm-chip--b"><i class="crm-dot crm-dot--lime"></i>1 tâche en retard</span>
+          <span class="crm-chip crm-chip--c">Pipeline · <b>48 500 MAD</b></span>
+          <a class="crm-open" href="https://ayanajem780.github.io/crm-kreova/#taches" target="_blank" rel="noopener">Ouvrir le CRM <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="crm-panel" role="tabpanel" id="crm-panel-2" aria-labelledby="crm-tab-2" hidden>
+          <div class="crm-window">
+            <div class="crm-window__bar"><i></i><i></i><i></i><span class="crm-window__url">crm · moov up / tournages</span></div>
+            <div class="crm-window__view"><img class="crm-pan" style="--pan:-40%" src="assets/images/crm/moovup-tournages.jpg" width="1440" height="1500" alt="CRM Moov Up, page Tournages : plans à filmer, matériel et espaces à prévenir (données d'exemple)" loading="lazy" decoding="async"></div>
+          </div>
+          <span class="crm-chip crm-chip--a"><i class="crm-dot crm-dot--wa"></i>Espace prévenu sur WhatsApp</span>
+          <span class="crm-chip crm-chip--b"><b>2/4</b> plans filmés</span>
+          <span class="crm-chip crm-chip--c">Matériel · qui l'apporte&nbsp;?</span>
+          <a class="crm-open" href="https://ayanajem780.github.io/moovup-site/crm/#tournages" target="_blank" rel="noopener">Ouvrir le CRM <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <p class="crm-note">Captures réalisées avec des données d'exemple. Les CRM en ligne sont réservés aux équipes, avec connexion.</p>
   </div>
 </section>
 
@@ -398,7 +463,7 @@
   <a href="contact.html" class="mobile-cta mobile-cta--primary">Start a Project</a>
 </div>
 
-<script src="./main.js" defer></script>
+<script src="./main.js?v=azora2" defer></script>
 <script src="./hero-experience.js" defer></script>
 <script src="./portfolio-shelf.js" defer></script>
 </body>
