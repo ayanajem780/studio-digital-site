@@ -4091,8 +4091,10 @@ h1 em, h2 em, h3 em{ font-style: normal; }
 .video-hero--full::after{ content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background: linear-gradient(180deg, rgba(6,10,38,.55) 0%, rgba(6,10,38,0) 22%, rgba(6,10,38,0) 75%, #060A26 100%); }
 .vortex-hero{ position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; pointer-events: none; }
-.vortex-hero__mark{ width: clamp(54px, 6vw, 92px); height: auto; opacity: .95; filter: drop-shadow(0 0 30px rgba(110,140,255,.55)); animation: vortexMark 6s ease-in-out infinite; }
-@keyframes vortexMark{ 0%,100%{ transform: scale(1); opacity: .9; } 50%{ transform: scale(1.06); opacity: 1; } }
+.vortex-hero__logo{ width: min(96vw, 1180px); aspect-ratio: 16 / 9; height: auto; opacity: 0; transition: opacity .35s ease;
+  -webkit-mask-image: radial-gradient(ellipse 46% 40% at 50% 50%, #000 82%, transparent 100%);
+          mask-image: radial-gradient(ellipse 46% 40% at 50% 50%, #000 82%, transparent 100%); }
+.vortex-hero__logo.is-playing{ opacity: 1; }
 .vortex-hero__cue{ position: absolute; z-index: 4; left: 50%; bottom: clamp(22px, 4vh, 40px); transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px;
   font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(245,244,241,.8); }
 .vortex-hero__cue span{ display: inline-block; animation: vortexCue 1.8s ease-in-out infinite; }
@@ -4100,7 +4102,7 @@ h1 em, h2 em, h3 em{ font-style: normal; }
 .vortex-hero__cue:hover{ color: #C8F45A; }
 /* barre du haut transparente tant qu'on est sur l'animation */
 body:has(.video-hero--full) .site-header:not(.is-scrolled){ background: transparent; border-bottom-color: transparent; box-shadow: none; }
-@media (prefers-reduced-motion: reduce){ .vortex-hero__mark, .vortex-hero__cue span{ animation: none; } }
+@media (prefers-reduced-motion: reduce){ .vortex-hero__cue span{ animation: none; } }
 @media (min-aspect-ratio: 1/1){
   /* écran large : l'anneau entier au centre, bords fondus dans le noir */
   .video-hero--full .video-hero-media{

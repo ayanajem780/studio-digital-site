@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css?v=azora7">
+<link rel="stylesheet" href="styles.css?v=azora8">
 </head>
 <body>
 
@@ -59,8 +59,32 @@
   <video class="video-hero-media" id="heroVideo" src="assets/video/azora-vortex.mp4" poster="assets/video/azora-vortex-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback noplaybackrate" aria-hidden="true" tabindex="-1"></video>
   <div class="video-hero-shield" aria-hidden="true"></div>
   <div class="vortex-hero" aria-hidden="true">
-    <img class="vortex-hero__mark" src="assets/images/azora-icon-white.svg" alt="" width="64" height="64">
+    <video class="vortex-hero__logo" id="heroLogoAnim" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
   </div>
+  <script>
+  /* Animation du logo (fond transparent) jouée à la fin de chaque boucle du vortex */
+  (function () {
+    var hero = document.getElementById('heroVideo'), logo = document.getElementById('heroLogoAnim');
+    if (!hero || !logo) return;
+    var ua = navigator.userAgent;
+    var safari = /Safari/.test(ua) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(ua);
+    logo.src = safari ? 'assets/video/azora-logo-anim.mov' : 'assets/video/azora-logo-anim.webm';
+    var played = false, last = 0;
+    function start() {
+      if (played) return; played = true;
+      logo.classList.add('is-playing');
+      try { logo.currentTime = 0; } catch (e) {}
+      var p = logo.play(); if (p && p.catch) p.catch(function () {});
+    }
+    logo.addEventListener('ended', function () { logo.classList.remove('is-playing'); });
+    hero.addEventListener('timeupdate', function () {
+      var t = hero.currentTime, d = hero.duration, L = logo.duration || 6;
+      if (t < last) played = false;            /* le vortex a recommencé */
+      last = t;
+      if (d && t >= d - L - 0.2) start();
+    });
+  })();
+  </script>
   <a class="vortex-hero__cue" href="#story">Découvrir <span aria-hidden="true">↓</span></a>
 </section>
 <!-- ============================================= -->
