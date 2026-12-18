@@ -4112,3 +4112,6 @@ body:has(.video-hero--full) .site-header:not(.is-scrolled){ background: transpar
             mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 58%, transparent 100%);
   }
 }
+/* Accueil : clip rouge — le fond de la page reprend son rouge pour que les bords se fondent */
+.video-hero--full{ background: #A50604; }
+.video-hero--full .video-hero-media{ background: #A50604; }
