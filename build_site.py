@@ -117,7 +117,7 @@ def page(title, description, canonical, active_nav, body, extra_head=""):
 <!-- Fonts -->
 {FONTS_LINK}
 
-<link rel="stylesheet" href="styles.css?v=azora2">
+<link rel="stylesheet" href="styles.css?v=azora3">
 {extra_head}</head>
 <body>
 
