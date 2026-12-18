@@ -4084,39 +4084,29 @@ h1 em, h2 em, h3 em{ font-style: normal; }
 }
 
 /* =================================================================
-   INTRO DE LA VIDÉO D'ACCUEIL — image du film, filtres qui s'enchaînent
-   (orange, gris inversé, rouge, bleu Azora…), « AZORA · icône · STUDIO »
+   ACCUEIL PLEIN ÉCRAN — animation Azora (vortex bleu) en boucle
    ================================================================= */
-.hero-intro{ display: none; position: absolute; z-index: 5; left: 0; right: 0; bottom: 0; top: var(--header-h, 85px); overflow: hidden; background: #060A26; color: #fff; pointer-events: none; }
-.hero-intro.is-on{ display: block; }
-.hero-intro.is-done{ opacity: 0; transition: opacity .8s ease; }
-.hero-intro__img{ position: absolute; inset: 0; background: url("assets/video/hero-intro-frame.jpg") center / cover no-repeat; transform: scale(var(--z, 1.08)); transition: transform .5s ease-out; }
-.hero-intro__tint{ position: absolute; inset: 0; mix-blend-mode: multiply; opacity: 0; }
-.hero-intro[data-grade="orange"] .hero-intro__img{ filter: grayscale(1) contrast(1.25) brightness(1.15) blur(1px); }
-.hero-intro[data-grade="orange"] .hero-intro__tint{ opacity: 1; background: linear-gradient(180deg, #FF8A2A 0%, #E8541A 60%, #3A1206 100%); }
-.hero-intro[data-grade="invert"] .hero-intro__img{ filter: grayscale(1) invert(1) contrast(.85) brightness(1.05); }
-.hero-intro[data-grade="invert2"] .hero-intro__img{ filter: grayscale(1) invert(1) contrast(1.1) brightness(.85); transform: scale(calc(var(--z) + .02)) translateX(-1%); }
-.hero-intro[data-grade="red"] .hero-intro__img{ filter: grayscale(1) contrast(1.35) brightness(1.1); }
-.hero-intro[data-grade="red"] .hero-intro__tint{ opacity: 1; background: linear-gradient(170deg, #FF3A2A 0%, #C8100E 55%, #2A0303 100%); }
-.hero-intro[data-grade="mono"] .hero-intro__img{ filter: grayscale(1) contrast(1.4) brightness(.75); }
-.hero-intro[data-grade="blue"] .hero-intro__img{ filter: grayscale(1) contrast(1.3) brightness(1.1); }
-.hero-intro[data-grade="blue"] .hero-intro__tint{ opacity: 1; background: linear-gradient(180deg, #6F7CFF 0%, #4B5BFF 50%, #060A26 100%); }
-.hero-intro[data-grade="deep"] .hero-intro__img{ filter: grayscale(1) contrast(1.5) brightness(.8); }
-.hero-intro[data-grade="deep"] .hero-intro__tint{ opacity: 1; background: linear-gradient(160deg, #B8401A 0%, #5A1208 55%, #120202 100%); }
-.hero-intro[data-grade="natural"] .hero-intro__img{ filter: none; }
-
-.hero-intro__mark{ position: absolute; left: 50%; top: 50%; width: clamp(46px, 6vw, 88px); height: auto; transform: translate(-50%, -50%); filter: drop-shadow(0 6px 24px rgba(0,0,0,.35)); }
-.hero-intro__word{ position: absolute; top: 50%; transform: translateY(-50%); font-family: "Avenir Next Condensed", "Avenir Next", "Avenir", "Helvetica Neue", Arial, sans-serif; font-weight: 500; font-size: clamp(16px, 2.4vw, 34px); letter-spacing: .04em; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
-.hero-intro__word--l{ left: 7%; }
-.hero-intro__word--r{ right: 7%; animation: heroIntroFlicker 1.1s steps(1) infinite; }
-@keyframes heroIntroFlicker{ 0%,100%{ opacity: 1; } 22%{ opacity: .35; } 26%{ opacity: 1; } 61%{ opacity: .55; } 64%{ opacity: 1; } }
-.hero-intro__corner{ position: absolute; top: 7%; font-size: clamp(8px, .8vw, 11px); letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
-.hero-intro__corner--l{ left: 3.5%; }
-.hero-intro__corner--r{ right: 3.5%; }
-.hero-intro__note{ position: absolute; bottom: 8%; max-width: 22ch; font-size: clamp(8px, .8vw, 11px); line-height: 1.35; opacity: .75; }
-.hero-intro__note--l{ left: 3.5%; }
-.hero-intro__note--r{ right: 3.5%; text-align: left; }
-@media (max-width: 900px){
-  .hero-intro{ top: var(--header-h, 69px); }
-  .hero-intro__corner, .hero-intro__note{ display: none; }
+.video-hero--full{ position: relative; height: 100vh; height: 100svh; min-height: 520px; padding-top: 0 !important; background: #000; overflow: hidden; }
+.video-hero--full .video-hero-media{ position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 50%; background: #000; }
+.video-hero--full::after{ content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(6,10,38,.55) 0%, rgba(6,10,38,0) 22%, rgba(6,10,38,0) 75%, #060A26 100%); }
+.vortex-hero{ position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; pointer-events: none; }
+.vortex-hero__mark{ width: clamp(54px, 6vw, 92px); height: auto; opacity: .95; filter: drop-shadow(0 0 30px rgba(110,140,255,.55)); animation: vortexMark 6s ease-in-out infinite; }
+@keyframes vortexMark{ 0%,100%{ transform: scale(1); opacity: .9; } 50%{ transform: scale(1.06); opacity: 1; } }
+.vortex-hero__cue{ position: absolute; z-index: 4; left: 50%; bottom: clamp(22px, 4vh, 40px); transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(245,244,241,.8); }
+.vortex-hero__cue span{ display: inline-block; animation: vortexCue 1.8s ease-in-out infinite; }
+@keyframes vortexCue{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(5px); } }
+.vortex-hero__cue:hover{ color: #C8F45A; }
+/* barre du haut transparente tant qu'on est sur l'animation */
+body:has(.video-hero--full) .site-header:not(.is-scrolled){ background: transparent; border-bottom-color: transparent; box-shadow: none; }
+@media (prefers-reduced-motion: reduce){ .vortex-hero__mark, .vortex-hero__cue span{ animation: none; } }
+@media (min-aspect-ratio: 1/1){
+  /* écran large : l'anneau entier au centre, bords fondus dans le noir */
+  .video-hero--full .video-hero-media{
+    inset: auto; top: 50%; left: 50%; width: auto; height: 118%; max-width: none;
+    transform: translate(-50%, -50%); object-fit: cover;
+    -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 58%, transparent 100%);
+            mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 58%, transparent 100%);
+  }
 }
