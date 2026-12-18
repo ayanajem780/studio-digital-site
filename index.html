@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css?v=azora3">
+<link rel="stylesheet" href="styles.css?v=azora4">
 </head>
 <body>
 
@@ -58,6 +58,44 @@
   <!-- Vidéo d'accueil Azora — pub cinématique, 21:9, sans son -->
   <video class="video-hero-media" id="heroVideo" src="assets/video/hero-koko-kreova-21x9.mp4" poster="assets/video/hero-koko-kreova-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback noplaybackrate" aria-hidden="true" tabindex="-1"></video>
   <div class="video-hero-shield" aria-hidden="true"></div>
+  <!-- Intro Azora Studio : image du film + filtres qui s'enchaînent, puis la vidéo démarre -->
+  <div class="hero-intro" id="heroIntro" aria-hidden="true">
+    <div class="hero-intro__img"></div>
+    <div class="hero-intro__tint"></div>
+    <span class="hero-intro__corner hero-intro__corner--l">Agadir · Maroc</span>
+    <span class="hero-intro__corner hero-intro__corner--r">Studio digital</span>
+    <span class="hero-intro__word hero-intro__word--l">AZORA</span>
+    <img class="hero-intro__mark" src="assets/images/azora-icon-white.svg" alt="" width="64" height="64">
+    <span class="hero-intro__word hero-intro__word--r">STUDIO</span>
+    <span class="hero-intro__note hero-intro__note--l">Stratégie, branding et création digitale pour les marques qui veulent grandir.</span>
+    <span class="hero-intro__note hero-intro__note--r">Nous lançons votre marque de A à Z, du logo à la dernière publicité.</span>
+  </div>
+  <script>
+  (function () {
+    var intro = document.getElementById('heroIntro'), video = document.getElementById('heroVideo');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var seen = false; try { seen = sessionStorage.getItem('azoraIntro') === '1'; } catch (e) {}
+    if (!intro || !video || reduce || seen) { if (intro) intro.remove(); return; }
+    intro.classList.add('is-on');
+    video.pause(); video.removeAttribute('autoplay');
+    var steps = [['orange', 380], ['invert', 300], ['invert2', 260], ['red', 360], ['mono', 280], ['blue', 380], ['deep', 300], ['orange', 260], ['natural', 520]];
+    var i = 0;
+    function next() {
+      if (i >= steps.length) return end();
+      intro.setAttribute('data-grade', steps[i][0]);
+      intro.style.setProperty('--z', (1.08 - i * 0.008).toFixed(3));
+      setTimeout(next, steps[i++][1]);
+    }
+    function end() {
+      try { sessionStorage.setItem('azoraIntro', '1'); } catch (e) {}
+      try { video.currentTime = 0; } catch (e) {}
+      var p = video.play(); if (p && p.catch) p.catch(function () {});
+      intro.classList.add('is-done');
+      setTimeout(function () { intro.remove(); }, 900);
+    }
+    setTimeout(next, 120);
+  })();
+  </script>
 </section>
 <!-- ============================================= -->
 <!-- STORY Azora : logo noir & blanc -> couleur    -->
