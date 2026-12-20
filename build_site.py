@@ -99,7 +99,8 @@ FOOTER = '''<footer class="site-footer">
   <a href="contact.html" class="mobile-cta mobile-cta--primary">Start a Project</a>
 </div>
 
-<script src="./main.js?v=azora2" defer></script>'''
+<script src="./main.js?v=azora2" defer></script>
+<script src="./mega-menu.js?v=2" defer></script>'''
 
 
 def page(title, description, canonical, active_nav, body, extra_head=""):
@@ -117,7 +118,7 @@ def page(title, description, canonical, active_nav, body, extra_head=""):
 <!-- Fonts -->
 {FONTS_LINK}
 
-<link rel="stylesheet" href="styles.css?v=azora3">
+<link rel="stylesheet" href="styles.css?v=azora12">
 {extra_head}</head>
 <body>
 
