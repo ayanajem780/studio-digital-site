@@ -149,6 +149,7 @@
       cols: [
         ['Explorer', [
           ['Portfolio', 'Branding, sites web et réseaux sociaux', 'work.html', 'folder'],
+          ['Photographie', '48 albums de notre photographe', 'work.html#photographie', 'camera'],
           ['CRM sur mesure', 'Les outils Azora et Moov Up', 'index.html#crm', 'crm'],
           ['Journal', 'Nos idées sur le marketing et l\'IA', 'article-agences-ia.html', 'book'],
           ['Notre méthode', 'Les étapes de chaque projet', 'process.html', 'layers']
