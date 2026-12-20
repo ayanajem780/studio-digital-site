@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css?v=azora12">
+<link rel="stylesheet" href="styles.css?v=azora13">
 </head>
 <body>
 
@@ -424,8 +424,14 @@
       <div class="marquee-group"><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i></div>
     </div>
   </div>
-  <a href="contact.html" class="talk-photo" data-reveal>
-    <img src="assets/images/lets-talk-kreova.jpg" alt="Let's talk about your project over a coffee — Azora" width="1680" height="944" loading="lazy">
+  <a href="contact.html" class="talk-photo talk-anim" data-reveal aria-label="Let's talk : parlons de votre projet avec Azora Studio">
+    <div class="lt" data-lt aria-hidden="true">
+      <img class="lt__logo" src="assets/images/azora-logo-white.svg" alt="" width="200" height="24">
+      <div class="lt__words lt__words--a"><span>LET'S</span><span>TALK!</span></div>
+      <div class="lt__words lt__words--b"><span>UN</span><span>PROJET&nbsp;?</span></div>
+      <i class="lt__rod"><span class="lt__bob"><img src="assets/images/azora-icon-white.svg" alt="" width="48" height="48"></span></i>
+      <p class="lt__foot"><span>Marketing digital 360° · Automatisation IA · Développement web</span><b>Parlons de votre projet autour d'un café <span aria-hidden="true">→</span></b></p>
+    </div>
   </a>
 </section>
 
@@ -481,6 +487,7 @@
 <script src="./main.js?v=azora3" defer></script>
 <script src="./mega-menu.js?v=2" defer></script>
 <script src="./crm-vortex.js?v=1" defer></script>
+<script src="./lets-talk.js?v=1" defer></script>
 <script src="./hero-experience.js" defer></script>
 <script src="./portfolio-shelf.js" defer></script>
 </body>

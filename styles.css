@@ -4198,3 +4198,38 @@ body:has(.video-hero--full) .site-header.mega-open{ background: #060A26; }
 .mega-acc__cat a{ display: block; padding: 7px 0; font-size: 15px; color: rgba(245,244,241,.78); }
 .mega-acc__cat a:hover{ color: #C8F45A; }
 @media (prefers-reduced-motion: reduce){ .mega-panel{ animation: none; } }
+
+/* =================================================================
+   « LET'S TALK » ANIMÉ — pendule Azora, le fil fait passer d'un texte à l'autre
+   ================================================================= */
+.talk-anim{ position: relative; }
+.lt{ position: relative; aspect-ratio: 16 / 9; overflow: hidden; color: #F5F4F1;
+  background:
+    radial-gradient(70% 90% at 50% 45%, rgba(75,91,255,.35) 0%, rgba(75,91,255,0) 60%),
+    radial-gradient(circle at 1px 1px, rgba(245,244,241,.07) 1px, transparent 1.5px) 0 0 / 22px 22px,
+    #060A26;
+  box-shadow: inset 0 0 0 1px rgba(245,244,241,.1); }
+.talk-anim .lt__logo{ position: absolute; top: 9%; left: 50%; transform: translateX(-50%); width: clamp(120px, 17%, 210px); height: auto; z-index: 3; }
+.lt__words{ position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 4%;
+  font-family: var(--font-display); font-weight: 800; font-size: clamp(44px, 10.5vw, 150px); line-height: .9; letter-spacing: -.02em; text-transform: uppercase; z-index: 1; }
+.lt__words--a{ color: #C8F45A; text-shadow: 0 18px 50px rgba(200,244,90,.18); }
+.lt__words--b{ color: #F5F4F1; clip-path: inset(0 0 0 100%); }
+.lt__rod{ position: absolute; z-index: 4; width: 2px; margin-left: -1px; transform-origin: 50% 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(245,244,241,0) 0%, rgba(245,244,241,.65) 35%, #F5F4F1 100%);
+  box-shadow: 6px 0 10px rgba(0,0,0,.35); }
+.lt__bob{ position: absolute; left: 50%; bottom: 0; width: clamp(50px, 6.4vw, 92px); aspect-ratio: 1; transform: translate(-50%, 82%);
+  display: grid; place-items: center; border-radius: 26%;
+  background: linear-gradient(150deg, #6F7CFF 0%, #4B5BFF 45%, #2A37C8 100%);
+  box-shadow: 0 22px 40px -12px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(6,10,38,.25); }
+.talk-anim .lt__bob img{ width: 58%; height: auto; transform: none; }
+.talk-anim:hover img{ transform: none; }
+.lt__foot{ position: absolute; left: 0; right: 0; bottom: 7%; z-index: 3; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 0 16px; }
+.lt__foot span{ font-size: clamp(9px, 1vw, 12px); letter-spacing: .22em; text-transform: uppercase; color: rgba(245,244,241,.6); }
+.lt__foot b{ font-size: clamp(12px, 1.3vw, 16px); font-weight: 600; color: #C8F45A; }
+.talk-anim:hover .lt__foot b{ color: #fff; }
+.talk-anim:focus-visible{ outline: 3px solid #C8F45A; outline-offset: 4px; }
+@media (max-width: 700px){
+  .lt{ aspect-ratio: 4 / 5; }
+  .lt__words{ font-size: clamp(40px, 14vw, 90px); }
+  .lt__bob{ width: 56px; }
+}
