@@ -1,3 +1,8 @@
+// Accueil : afficher azorastudio.ma au lieu de azorastudio.ma/index.html
+if (location.protocol !== "file:" && /\/index\.html$/.test(location.pathname)) {
+  history.replaceState(history.state, "", location.pathname.replace(/index\.html$/, "") + location.search + location.hash);
+}
+
 /* =================================================================
    ANDIGITAL — SCRIPT PRINCIPAL (toutes les pages)
    1. Header au scroll

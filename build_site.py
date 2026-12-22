@@ -17,11 +17,11 @@ FONTS_LINK = (
 )
 
 NAV_ITEMS = [
-    ("index.html", "Home"),
+    ("/", "Home"),
     ("about.html", "About"),
     ("services.html", "Services"),
     ("work.html", "Work"),
-    ("index.html#crm", "CRM"),
+    ("/#crm", "CRM"),
     ("process.html", "Process"),
     ("faq.html", "FAQ"),
 ]
@@ -35,7 +35,7 @@ def header(active):
     links_html = "\n".join(links)
     return f'''<header class="site-header" id="siteHeader">
   <div class="container header-inner">
-    <a href="index.html" class="brand">
+    <a href="/" class="brand">
       <svg class="brand-mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
         <path d="M5 23C5 15 27 17 27 9" fill="none" class="svg-stroke-green" stroke-width="2.2" stroke-linecap="round"/>
         <circle cx="27" cy="9" r="3" class="svg-fill-pink"/>
@@ -58,7 +58,7 @@ def header(active):
 FOOTER = '''<footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-brand">
-      <a href="index.html" class="brand">
+      <a href="/" class="brand">
         <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
           <path d="M5 23C5 15 27 17 27 9" fill="none" class="svg-stroke-green" stroke-width="2.2" stroke-linecap="round"/>
           <circle cx="27" cy="9" r="3" class="svg-fill-pink"/>
@@ -99,8 +99,8 @@ FOOTER = '''<footer class="site-footer">
   <a href="contact.html" class="mobile-cta mobile-cta--primary">Start a Project</a>
 </div>
 
-<script src="./main.js?v=azora2" defer></script>
-<script src="./mega-menu.js?v=3" defer></script>'''
+<script src="./main.js?v=azora4" defer></script>
+<script src="./mega-menu.js?v=4" defer></script>'''
 
 
 def page(title, description, canonical, active_nav, body, extra_head=""):

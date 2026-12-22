@@ -86,7 +86,7 @@
         ['Applications & produits', [
           ['Applications mobiles', 'iOS et Android, simples à utiliser', 'contact.html', 'phone'],
           ['Plateformes SaaS', 'Votre idée transformée en produit', 'contact.html', 'cogs'],
-          ['CRM sur mesure', 'Vos clients, tâches et équipes au même endroit', 'index.html#crm', 'crm'],
+          ['CRM sur mesure', 'Vos clients, tâches et équipes au même endroit', '/#crm', 'crm'],
           ['Maintenance & hébergement', 'Mises à jour, sauvegardes et sécurité', 'contact.html', 'wrench']
         ]]
       ] },
@@ -103,7 +103,7 @@
           ['Diffusion de contenu', 'Publication automatique sur vos réseaux', 'contact.html', 'broadcast']
         ]],
         ['Automatisations', [
-          ['CRM', 'Leads et clients suivis sans effort', 'index.html#crm', 'users'],
+          ['CRM', 'Leads et clients suivis sans effort', '/#crm', 'users'],
           ['Email', 'Campagnes et relances automatiques', 'contact.html', 'mail'],
           ['Prospection', 'Des leads qualifiés chaque semaine', 'contact.html', 'funnel'],
           ['Reporting', 'Tableaux de bord mis à jour seuls', 'contact.html', 'chart']
@@ -150,7 +150,7 @@
         ['Explorer', [
           ['Portfolio', 'Branding, sites web et réseaux sociaux', 'work.html', 'folder'],
           ['Photographie', '48 albums de notre photographe', 'work.html#photographie', 'camera'],
-          ['CRM sur mesure', 'Les outils Azora et Moov Up', 'index.html#crm', 'crm'],
+          ['CRM sur mesure', 'Les outils Azora et Moov Up', '/#crm', 'crm'],
           ['Journal', 'Nos idées sur le marketing et l\'IA', 'article-agences-ia.html', 'book'],
           ['Notre méthode', 'Les étapes de chaque projet', 'process.html', 'layers']
         ]]
