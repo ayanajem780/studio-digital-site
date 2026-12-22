@@ -3710,6 +3710,11 @@ html, body{ background: #060A26; color: var(--ink); }
 .site-header .nav-link{ color: rgba(255,255,255,0.72); border-bottom-color: var(--line-dark); }
 .site-header .nav-link:hover{ color: #fff; }
 
+/* Barre du bas (téléphone) */
+.mobile-cta-bar{ background: rgba(6,10,38,0.94); border-top: 1px solid var(--line-dark); }
+.mobile-cta--ghost{ color: #fff; border-color: rgba(255,255,255,0.45); }
+.mobile-cta--primary{ background: #F5F4F1; color: #060A26; }
+
 /* Sections : toutes sur fond noir */
 .video-hero, .hero-premium, .page-hero, .scrolly, .method, .brief,
 .split-section--dark, .split-section--alt, .cta-banner, .transition,
