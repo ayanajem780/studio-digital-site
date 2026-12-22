@@ -113,7 +113,7 @@ def page(title, description, canonical, active_nav, body, extra_head=""):
 <meta name="theme-color" content="#060A26">
 <title>{title}</title>
 <meta name="description" content="{description}">
-<link rel="canonical" href="https://studio-digital-site.vercel.app/{canonical}">
+<link rel="canonical" href="https://azorastudio.ma/{canonical}">
 
 <!-- Fonts -->
 {FONTS_LINK}
