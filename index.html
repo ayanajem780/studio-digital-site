@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css?v=azora15">
+<link rel="stylesheet" href="styles.css?v=azora19">
 </head>
 <body>
 
@@ -53,40 +53,40 @@
 <!-- ============================================= -->
 <!-- HERO + LE CONSTAT — une seule séquence de scroll                -->
 <!-- ============================================= -->
-<section class="video-hero video-hero--full" id="home">
-  <h1 class="sr-only">Azora — Lancer votre marque de A à Z</h1>
-  <!-- Accueil Azora : clip bleu plein écran, en boucle, sans son -->
-  <video class="video-hero-media" id="heroVideo" src="assets/video/azora-hero-blue.mp4" poster="assets/video/azora-hero-blue-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback noplaybackrate" aria-hidden="true" tabindex="-1"></video>
-  <div class="video-hero-shield" aria-hidden="true"></div>
-  <div class="vortex-hero" aria-hidden="true">
-    <video class="vortex-hero__logo" id="heroLogoAnim" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
+<section class="sp-hero" id="home" data-spiral="hero">
+  <div class="container sp-hero__inner">
+    <p class="sp-hero__note" data-type="2">Marketing digital, automatisation IA<br>et développement web, à Agadir.</p>
+    <h1 class="sp-title sp-hero__title" data-type="1">Lancez votre marque<br><em>de <b>A à Z</b></em></h1>
   </div>
-  <script>
-  /* Animation du logo (fond transparent) jouée à la fin de chaque boucle du vortex */
-  (function () {
-    var hero = document.getElementById('heroVideo'), logo = document.getElementById('heroLogoAnim');
-    if (!hero || !logo) return;
-    var ua = navigator.userAgent;
-    var safari = /Safari/.test(ua) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(ua);
-    logo.src = safari ? 'assets/video/azora-logo-anim.mov' : 'assets/video/azora-logo-anim.webm';
-    var played = false, last = 0;
-    function start() {
-      if (played) return; played = true;
-      logo.classList.add('is-playing');
-      try { logo.currentTime = 0; } catch (e) {}
-      var p = logo.play(); if (p && p.catch) p.catch(function () {});
-    }
-    logo.addEventListener('ended', function () { logo.classList.remove('is-playing'); });
-    hero.addEventListener('timeupdate', function () {
-      var t = hero.currentTime, d = hero.duration, L = logo.duration || 6;
-      if (t < last) played = false;            /* le vortex a recommencé */
-      last = t;
-      if (d && t >= d - L - 0.2) start();
-    });
-  })();
-  </script>
-  <a class="vortex-hero__cue" href="#story">Découvrir <span aria-hidden="true">↓</span></a>
+  <a class="sp-hero__cue" href="#metiers">Faire défiler
+    <svg viewBox="0 0 16 24" width="14" height="21" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1" y="1" width="14" height="22" rx="7"/><path d="M8 6v4" stroke-linecap="round"/></svg>
+  </a>
 </section>
+
+<!-- Trois métiers : les cartes sortent de derrière celle du milieu -->
+<section class="sp-cards" id="metiers" data-spiral="cards">
+  <div class="container">
+    <h2 class="sp-title sp-cards__title">Trois métiers, <em>une seule <b>équipe</b></em></h2>
+    <ul class="sp-cards__list" id="spCards">
+      <li class="sp-card"><a href="service-marketing-strategy.html">
+        <span class="sp-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+        <span class="sp-card__name">Marketing digital 360°</span>
+        <span class="sp-card__txt">Une stratégie, des contenus et des campagnes qui attirent vos clients.</span>
+      </a></li>
+      <li class="sp-card"><a href="#crm">
+        <span class="sp-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg></span>
+        <span class="sp-card__name">Automatisation IA</span>
+        <span class="sp-card__txt">Des outils intelligents qui font gagner du temps à votre équipe.</span>
+      </a></li>
+      <li class="sp-card"><a href="service-web-design-development.html">
+        <span class="sp-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.6h.01"/></svg></span>
+        <span class="sp-card__name">Développement web</span>
+        <span class="sp-card__txt">Des sites rapides qui transforment chaque visite en contact.</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ============================================= -->
 <!-- STORY Azora : logo noir & blanc -> couleur    -->
 <!-- ============================================= -->
@@ -435,6 +435,26 @@
   </a>
 </section>
 
+<!-- Fin de page : dernière question -->
+<section class="sp-contact" id="question" data-spiral="contact">
+  <div class="container">
+    <div class="sp-contact__head">
+      <h2 class="sp-title">Encore des <br><em><b>questions</b> ?</em></h2>
+      <a class="sp-contact__go" href="contact.html" aria-label="Aller à la page contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+    <a class="sp-contact__bar" href="mailto:contact@azorastudio.ma"><span>Posez-nous votre question</span><b>contact@azorastudio.ma</b></a>
+    <ul class="sp-contact__tags">
+      <li><a href="service-marketing-strategy.html">Stratégie</a></li>
+      <li><a href="service-branding-identity.html">Branding</a></li>
+      <li><a href="service-web-design-development.html">Sites web</a></li>
+      <li><a href="service-social-media-management.html">Réseaux sociaux</a></li>
+      <li><a href="service-advertising-paid-media.html">Publicité</a></li>
+      <li><a href="service-seo-web-visibility.html">SEO</a></li>
+      <li><a href="service-photography.html">Photographie</a></li>
+    </ul>
+  </div>
+</section>
+
 </main>
 
 <!-- ============================================= -->
@@ -490,5 +510,6 @@
 <script src="./lets-talk.js?v=1" defer></script>
 <script src="./hero-experience.js" defer></script>
 <script src="./portfolio-shelf.js" defer></script>
+<script src="./spiral.js?v=3" defer></script>
 </body>
 </html>
