@@ -549,7 +549,7 @@ def render_service_page(s):
   </div>
 </section>'''
     return page(
-        title=f'{s["title"]} — Azora, agence à Agadir',
+        title=f'{s["title"]} | Azora, agence à Agadir',
         description=s["meta"],
         canonical=f'service-{s["slug"]}.html',
         active_nav="services.html",
@@ -590,7 +590,7 @@ def render_services_hub():
   </div>
 </section>'''
     return page(
-        title="Services — Marketing, branding, création digitale | Azora Studio",
+        title="Services : Marketing, branding, création digitale | Azora Studio",
         description="Les 16 expertises d’Azora : stratégie marketing, branding, web design, réseaux sociaux, publicité, SEO, vidéo, photographie et plus, pour les marques au Maroc.",
         canonical="services.html",
         active_nav="services.html",
@@ -689,7 +689,7 @@ def render_about():
   </div>
 </section>'''
     return page(
-        title="About — Qui nous sommes | Azora Studio, agence à Agadir",
+        title="About : Qui nous sommes | Azora Studio, agence à Agadir",
         description="Découvrez Azora : notre vision, notre mission, nos valeurs et notre approche pour construire des marques cohérentes au Maroc, du positionnement à la croissance.",
         canonical="about.html",
         active_nav="about.html",
@@ -756,7 +756,7 @@ def render_process():
   </div>
 </section>'''
     return page(
-        title="Process — Notre méthode de travail | Azora Studio",
+        title="Process : Notre méthode de travail | Azora Studio",
         description="Discover, Strategize, Create, Launch, Optimize, Grow : découvrez le processus en six étapes d’Azora pour construire et développer votre marque.",
         canonical="process.html",
         active_nav="process.html",
@@ -849,7 +849,7 @@ def render_work():
   </div>
 </section>'''
     return page(
-        title="Work — Portfolio | Azora Studio, agence à Agadir",
+        title="Work : Portfolio | Azora Studio, agence à Agadir",
         description="Le portfolio Azora : branding, sites web, réseaux sociaux, photographie, vidéo et publicité — projets réels, contexte, stratégie et résultats.",
         canonical="work.html",
         active_nav="work.html",
@@ -943,7 +943,7 @@ def render_contact():
   </div>
 </section>'''
     return page(
-        title="Contact — Démarrer un projet | Azora Studio",
+        title="Contact : Démarrer un projet | Azora Studio",
         description="Contactez Azora pour votre projet de marketing, branding ou création digitale à Agadir. Premier échange gratuit, réponse sous 24h ouvrées.",
         canonical="contact.html",
         active_nav="",
@@ -1053,7 +1053,7 @@ def render_faq():
   </div>
 </section>'''
     return page(
-        title="FAQ — Questions fréquentes | Azora Studio",
+        title="FAQ : Questions fréquentes | Azora Studio",
         description="Toutes les réponses sur nos services, délais, budgets, projets sur mesure et fonctionnement, pour bien démarrer votre projet avec Azora.",
         canonical="faq.html",
         active_nav="faq.html",
