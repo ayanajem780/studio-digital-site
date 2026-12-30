@@ -132,17 +132,6 @@
           ['Contenus de marque', 'Séries, formats courts et campagnes', 'service-content-creation.html', 'pen']
         ]]
       ] },
-    { id: 'formation', label: 'Formations IA', tag: 'Formation', title: 'Formations IA',
-      desc: 'Des ateliers concrets pour que vos équipes utilisent l\'IA dès le lendemain, sur leurs vrais dossiers.',
-      cta: ['Demander le programme', 'contact.html'],
-      cols: [
-        ['Ateliers', [
-          ['IA pour dirigeants', 'Comprendre, choisir et piloter vos projets IA', 'contact.html', 'grad'],
-          ['IA pour le marketing', 'Contenus, publicités et analyses plus rapides', 'contact.html', 'spark'],
-          ['Création de contenu avec l\'IA', 'Visuels, vidéos et textes de marque', 'contact.html', 'pen'],
-          ['Automatisation sans code', 'Relier vos outils et gagner des heures', 'contact.html', 'cogs']
-        ]]
-      ] },
     { id: 'work', label: 'Réalisations', tag: 'Portfolio', title: 'Nos réalisations',
       desc: 'Identités, sites, réseaux sociaux et CRM : ce que nous avons construit pour nos clients.',
       cta: ['Voir le portfolio', 'work.html'],
