@@ -23,11 +23,12 @@
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wdth,wght@0,6..12,75..125,300..800;1,6..12,75..125,300..800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="styles.css?v=azora19">
+<link rel="stylesheet" href="accueil.css?v=1">
 </head>
-<body>
+<body class="np">
 
 <!-- ============================================= -->
 <!-- HEADER / NAVIGATION                            -->
@@ -50,7 +51,7 @@
       <a href="/#crm" class="nav-link">CRM</a>
       <a href="process.html" class="nav-link">Process</a>
       <a href="faq.html" class="nav-link">FAQ</a>
-      <a href="contact.html" class="btn btn--primary btn--small">Start a Project</a>
+      <a href="#contact" class="btn btn--primary btn--small">Réserver un appel</a>
     </nav>
 
     <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -61,381 +62,204 @@
 
 <main>
 
-<!-- ============================================= -->
-<!-- HERO + LE CONSTAT — une seule séquence de scroll                -->
-<!-- ============================================= -->
-<section class="sp-hero" id="home" data-spiral="hero">
-  <div class="container sp-hero__inner">
-    <p class="sp-hero__note" data-type="2">Marketing digital, automatisation IA<br>et développement web, à Agadir.</p>
-    <h1 class="sp-title sp-hero__title" data-type="1">Lancez votre marque<br><em>de <b>A à Z</b></em></h1>
+<!-- ACCUEIL : titre + vague de fils -->
+<section class="z-hero" id="home">
+  <div class="z-wrap">
+    <h1>Lancez votre marque<br>de A à Z</h1>
+    <p class="z-lead">Une seule équipe pour votre image, vos contenus et vos ventes.</p>
+    <p class="z-sub">Azora Studio est une agence de marketing digital, d’automatisation IA et de développement web à Agadir. Nous construisons votre marque, puis nous lui amenons des clients.</p>
+    <a class="z-btn" href="#contact">Réserver un appel gratuit<i aria-hidden="true"></i></a>
   </div>
-  <a class="sp-hero__cue" href="#metiers">Faire défiler
-    <svg viewBox="0 0 16 24" width="14" height="21" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1" y="1" width="14" height="22" rx="7"/><path d="M8 6v4" stroke-linecap="round"/></svg>
-  </a>
+  <div class="z-wave">
+    <canvas data-fils="vague" aria-hidden="true"></canvas>
+    <ol><li>Stratégie</li><li>Création</li><li>Lancement</li><li>Croissance</li></ol>
+  </div>
+  <dl class="z-wrap z-facts">
+    <div><dt>expertises sous le même toit</dt><dd>16</dd></div>
+    <div><dt>comptes Instagram gérés au quotidien</dt><dd>6</dd></div>
+    <div><dt>ouvrées pour une première réponse</dt><dd>24 h</dd></div>
+  </dl>
 </section>
 
-<!-- Trois métiers : les cartes sortent de derrière celle du milieu -->
-<section class="sp-cards" id="metiers" data-spiral="cards">
-  <div class="container">
-    <h2 class="sp-title sp-cards__title">Trois métiers, <em>une seule <b>équipe</b></em></h2>
-    <ul class="sp-cards__list" id="spCards">
-      <li class="sp-card"><a href="service-marketing-strategy.html">
-        <span class="sp-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
-        <span class="sp-card__name">Marketing digital 360°</span>
-        <span class="sp-card__txt">Une stratégie, des contenus et des campagnes qui attirent vos clients.</span>
-      </a></li>
-      <li class="sp-card"><a href="#crm">
-        <span class="sp-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg></span>
-        <span class="sp-card__name">Automatisation IA</span>
-        <span class="sp-card__txt">Des outils intelligents qui font gagner du temps à votre équipe.</span>
-      </a></li>
-      <li class="sp-card"><a href="service-web-design-development.html">
-        <span class="sp-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.6h.01"/></svg></span>
-        <span class="sp-card__name">Développement web</span>
-        <span class="sp-card__txt">Des sites rapides qui transforment chaque visite en contact.</span>
-      </a></li>
-    </ul>
-  </div>
+<!-- MARQUES -->
+<section class="z-brands" aria-labelledby="t-marques">
+  <h2 id="t-marques">Les marques de notre portfolio</h2>
+  <div class="z-marq "><ul><li><b>MFC</b><span>Restaurant</span></li><li><b>ARCH</b><span>Aluminium et verre</span></li><li><b>Amori</b><span>Glaces</span></li><li><b>Complexe Moov&#x27;Up</b><span>Sport</span></li><li><b>Anaïs Clinic</b><span>Esthétique</span></li><li><b>O&amp;S Arganique</b><span>Coopérative</span></li><li><b>Koko Kombucha</b><span>Boisson</span></li></ul><ul aria-hidden="true"><li><b>MFC</b><span>Restaurant</span></li><li><b>ARCH</b><span>Aluminium et verre</span></li><li><b>Amori</b><span>Glaces</span></li><li><b>Complexe Moov&#x27;Up</b><span>Sport</span></li><li><b>Anaïs Clinic</b><span>Esthétique</span></li><li><b>O&amp;S Arganique</b><span>Coopérative</span></li><li><b>Koko Kombucha</b><span>Boisson</span></li></ul></div>
+  <div class="z-marq z-marq--rev"><ul><li><b>Evolve Hommes</b><span>Barbershop</span></li><li><b>Insolance</b><span>Chaussures</span></li><li><b>VTC</b><span>Conférences</span></li><li><b>Lady Moov&#x27;Up</b><span>Fitness</span></li><li><b>Artisania</b><span>Décoration</span></li><li><b>Anaïs Institut</b><span>Beauté</span></li><li><b>New Express</b><span>Transport</span></li><li><b>Power Gym</b><span>Musculation</span></li></ul><ul aria-hidden="true"><li><b>Evolve Hommes</b><span>Barbershop</span></li><li><b>Insolance</b><span>Chaussures</span></li><li><b>VTC</b><span>Conférences</span></li><li><b>Lady Moov&#x27;Up</b><span>Fitness</span></li><li><b>Artisania</b><span>Décoration</span></li><li><b>Anaïs Institut</b><span>Beauté</span></li><li><b>New Express</b><span>Transport</span></li><li><b>Power Gym</b><span>Musculation</span></li></ul></div>
 </section>
 
-<!-- ============================================= -->
-<!-- STORY Azora : logo noir & blanc -> couleur    -->
-<!-- ============================================= -->
-<section class="kv-story" id="story">
-  <div class="container kv-story-grid">
-    <figure class="kv-story-media" id="kvStoryMedia" data-reveal>
-      <img src="assets/images/azora-story.jpg" width="1024" height="1024" alt="Logo Azora Studio" loading="lazy" decoding="async">
-    </figure>
-    <div class="kv-story-text" data-reveal data-reveal-delay="1">
-      <p class="kv-why-kicker">Notre histoire</p>
-      <h2 class="kv-why-title">Pourquoi Azora<i>?</i></h2>
-      <p class="kv-why-lead">Parce que chaque idée mérite plus qu'une simple exécution.</p>
-      <p class="kv-why-body">
-        <strong>Azora</strong> réunit <span class="kv-hl kv-hl--blue">marketing digital 360°</span>, <span class="kv-hl kv-hl--lilac">automatisation IA</span> et <span class="kv-hl kv-hl--green">développement web</span> sous un même toit&nbsp;: une stratégie, des contenus et des campagnes qui attirent vos clients, des outils intelligents qui font gagner du temps à votre équipe, et des sites rapides qui transforment chaque visite en contact.
-      </p>
-      
-    </div>
-  </div>
-</section>
-
-<!-- Bulle WhatsApp flottante -->
-<a href="https://wa.me/212660147345" class="kv-wa" id="kvWa" target="_blank" rel="noopener" aria-label="Nous contacter sur WhatsApp">
-  <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  <span class="kv-wa-dot" aria-hidden="true"></span>
-</a>
-
-<!-- ============================================= -->
-<!-- 02 — SERVICES (liste éditoriale numérotée)      -->
-<!-- ============================================= -->
-<!-- ============================================= -->
-<!-- TRANSITION — vers les services                 -->
-<!-- ============================================= -->
-<section class="services" id="services">
-  <div class="photo-band" aria-label="Nos shootings photo">
+<!-- BARRE DE PHOTOS -->
+<div class="photo-band" aria-label="Nos shootings photo">
     <div class="photo-band-track">
       <div class="photo-band-group"><a href="photographie.html#selenite"><img src="assets/photos/bande-01.jpg" alt="Vases et coupelles en onyx" loading="lazy" decoding="async"></a><a href="photographie.html#insolance"><img src="assets/photos/bande-07.jpg" alt="Sandales Insolance portées" loading="lazy" decoding="async"></a><a href="photographie.html#artisania"><img src="assets/photos/bande-03.jpg" alt="Photophores en pierre" loading="lazy" decoding="async"></a><a href="photographie.html#artisania"><img src="assets/photos/bande-04.jpg" alt="Salon Artisania Home" loading="lazy" decoding="async"></a><a href="photographie.html#insolance"><img src="assets/photos/bande-09.jpg" alt="Mules Insolance en cuir camel" loading="lazy" decoding="async"></a><a href="photographie.html#selenite"><img src="assets/photos/bande-02.jpg" alt="Coupelles cœur et bijoux berbères" loading="lazy" decoding="async"></a><a href="photographie.html#artisania"><img src="assets/photos/bande-05.jpg" alt="Céramique et verres beldi" loading="lazy" decoding="async"></a><a href="photographie.html#insolance"><img src="assets/photos/bande-08.jpg" alt="Sandales Insolance sur pochon" loading="lazy" decoding="async"></a><a href="photographie.html#artisania"><img src="assets/photos/bande-06.jpg" alt="Lampe en rotin" loading="lazy" decoding="async"></a><a href="photographie.html#insolance"><img src="assets/photos/bande-10.jpg" alt="Sandales Insolance vues du dessus" loading="lazy" decoding="async"></a></div>
       <div class="photo-band-group" aria-hidden="true"><a tabindex="-1" href="photographie.html#selenite"><img src="assets/photos/bande-01.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#insolance"><img src="assets/photos/bande-07.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#artisania"><img src="assets/photos/bande-03.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#artisania"><img src="assets/photos/bande-04.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#insolance"><img src="assets/photos/bande-09.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#selenite"><img src="assets/photos/bande-02.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#artisania"><img src="assets/photos/bande-05.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#insolance"><img src="assets/photos/bande-08.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#artisania"><img src="assets/photos/bande-06.jpg" alt="" loading="lazy" decoding="async"></a><a tabindex="-1" href="photographie.html#insolance"><img src="assets/photos/bande-10.jpg" alt="" loading="lazy" decoding="async"></a></div>
     </div>
   </div>
 
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <p class="section-kicker section-kicker--num"><span>02</span> Ce que nous faisons</p>
-      <h2 class="section-title">16 expertises, <em>une seule</em> agence à piloter.</h2>
-      <p class="section-desc">Stratégie, création, acquisition : chaque expertise est disponible seule ou combinée dans un plan cohérent — vous ne gérez qu'un seul interlocuteur.</p>
+<!-- PROBLÈMES / SOLUTIONS -->
+<section class="z-sec" id="metiers">
+  <div class="z-wrap">
+    <div class="z-head"><h2>Vous avez l’ambition. Nous avons la méthode.</h2></div>
+    <div class="z-duo">
+      <div class="z-prob"><h3 class="z-duo__t">Ce qui vous freine</h3><ul><li><h3>Vos publications ne ramènent personne</h3><p>Des likes, mais peu de messages et peu de ventes.</p></li><li><h3>Vous payez de la publicité sans savoir ce qu’elle rapporte</h3><p>Le budget part, le résultat reste flou.</p></li><li><h3>Votre image change d’un support à l’autre</h3><p>Un logo ici, un autre style là, un site qui date.</p></li><li><h3>Les messages restent sans réponse</h3><p>Un client qui attend va voir ailleurs.</p></li></ul></div>
+      <div class="z-sol"><h3 class="z-duo__t"><img src="assets/images/azora-icon-white.svg" alt="" width="30" height="30">Ce que nous faisons</h3><details><summary><span><b>Des contenus reliés à une offre</b><small>Chaque Reel et chaque post mène à une action.</small></span></summary><p>Planning éditorial, shooting sur place, montage et publication. Chaque contenu renvoie vers une réservation, un message WhatsApp ou une commande.</p></details><details><summary><span><b>Des campagnes suivies du clic au client</b><small>Le suivi est installé avant la première annonce.</small></span></summary><p>Campagnes Meta, Google et TikTok, objectifs définis avec vous et rapport régulier, lisible, sans jargon.</p></details><details><summary><span><b>Une identité unique partout</b><small>Logo, site, réseaux et imprimés parlent d’une seule voix.</small></span></summary><p>Un brand book complet : logo, couleurs, typographies, ton et règles d’usage, puis son application sur votre site et vos réseaux.</p></details><details><summary><span><b>Des réponses et des relances automatiques</b><small>Un agent IA sur WhatsApp et un CRM à votre mesure.</small></span></summary><p>L’agent répond aux questions fréquentes et prend les rendez-vous. Votre équipe reprend la main quand il le faut.</p></details></div>
     </div>
+  </div>
+</section>
 
-    <ul class="kv-circles">
-      <li class="kv-circle kv-circle--blue" data-reveal>
-        <a href="service-marketing-strategy.html">
-          <span class="kv-circle-pix" aria-hidden="true"></span>
-          <span class="kv-circle-label">Azora · 01</span>
-          <span class="kv-circle-name">Marketing Strategy</span>
-        </a>
-      </li>
-      <li class="kv-circle kv-circle--lilac" data-reveal>
-        <a href="service-branding-identity.html">
-          <span class="kv-circle-pix" aria-hidden="true"></span>
-          <span class="kv-circle-label">Azora · 02</span>
-          <span class="kv-circle-name">Branding &amp; Identity</span>
-        </a>
-      </li>
-      <li class="kv-circle kv-circle--cream" data-reveal>
-        <a href="service-web-design-development.html">
-          <span class="kv-circle-pix" aria-hidden="true"></span>
-          <span class="kv-circle-label">Azora · 03</span>
-          <span class="kv-circle-name">Web Design &amp; Development</span>
-        </a>
-      </li>
-      <li class="kv-circle kv-circle--green" data-reveal>
-        <a href="service-social-media-management.html">
-          <span class="kv-circle-pix" aria-hidden="true"></span>
-          <span class="kv-circle-label">Azora · 04</span>
-          <span class="kv-circle-name">Social Media Management</span>
-        </a>
-      </li>
-    </ul>
-
-    <a href="services.html" class="portfolio-see-all" data-reveal>Voir les 16 expertises <span aria-hidden="true">→</span></a>
-
-    <figure class="services-film" data-reveal>
-      <div class="services-film__frame">
-        <iframe src="https://player.vimeo.com/video/578628063?dnt=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;color=C8F45A" title="Koko Combucha — film publicitaire" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<!-- SIMULATEUR -->
+<section class="z-sec z-sim" id="simulateur">
+  <div class="z-wrap">
+    <div class="z-head"><h2>De la publicité au client</h2><p>Choisissez votre activité et voyez ce que devient chaque dirham investi.</p></div>
+    <div class="z-tabs" role="tablist" aria-label="Votre activité" id="simTabs"></div>
+    <div class="z-funnel">
+      <ol id="simSteps"></ol>
+      <canvas data-fils="entonnoir" id="simCanvas" aria-hidden="true"></canvas>
+    </div>
+    <div class="z-simbox">
+      <div class="z-simbox__in">
+        <label for="simBudget">Budget publicitaire par mois <output id="simBudgetO"></output></label>
+        <input type="range" id="simBudget" min="1000" max="20000" step="500" value="3000">
+        <label for="simPanier"><span id="simPanierL"></span> <output id="simPanierO"></output></label>
+        <input type="range" id="simPanier">
       </div>
-      <figcaption class="services-film__cap"><span class="services-film__dot" aria-hidden="true"></span>Koko Combucha · film publicitaire · réalisation Azora Studio</figcaption>
-    </figure>
+      <dl aria-live="polite">
+        <div><dt>Coût par client</dt><dd id="simCout"></dd></div>
+        <div><dt>Ventes générées</dt><dd id="simCA"></dd></div>
+        <div class="on"><dt>Pour 1 DH investi</dt><dd id="simRet"></dd></div>
+      </dl>
+    </div>
+    <p class="z-note" id="simNote"></p>
+    <p class="z-center"><a class="z-btn" href="#contact">Faire le calcul avec mes chiffres<i aria-hidden="true"></i></a></p>
   </div>
 </section>
 
-<!-- ============================================= -->
-<!-- 03 — MÉTHODE                                    -->
-<!-- ============================================= -->
-<section class="method" id="methode">
-  <div class="container">
-    <figure class="kv-method-video kv-band-video" data-reveal>
-      <video src="assets/video/new-express.mp4" poster="assets/video/new-express-poster.jpg"
-             autoplay muted loop playsinline controls preload="metadata"
-             aria-label="Vidéo : New Express, réalisée par Zakaria Habbad"></video>
-    </figure>
-  </div>
-
-  <div class="container">
-    <p class="section-kicker section-kicker--num section-kicker--light" data-reveal><span>03</span> Notre approche</p>
-    <h2 class="section-title section-title--light" data-reveal>Un processus clair. Zéro blabla.</h2>
-
-    <figure class="kv-method-video" data-reveal>
-      <video src="assets/video/kreova-methode.mp4" poster="assets/video/kreova-methode-poster.jpg"
-             autoplay muted loop playsinline controls preload="metadata"
-             aria-label="Vidéo : notre méthode en six étapes"></video>
-    </figure>
-
-    <a href="process.html" class="portfolio-see-all portfolio-see-all--light" data-reveal>Découvrir notre méthode en détail <span aria-hidden="true">→</span></a>
+<!-- RÉALISATIONS -->
+<section class="z-sec" id="portfolio">
+  <div class="z-wrap">
+    <div class="z-head"><h2>Ce que nous avons construit</h2><p>Des identités, des sites, des comptes animés et des images. Ouvrez un projet pour le parcourir.</p></div>
+    <div class="z-chips" role="group" aria-label="Filtrer les projets">
+      <button type="button" aria-pressed="true" data-f="">Tous les projets</button><button type="button" aria-pressed="false" data-f="branding">Branding</button><button type="button" aria-pressed="false" data-f="web">Sites web</button><button type="button" aria-pressed="false" data-f="social">Réseaux sociaux</button><button type="button" aria-pressed="false" data-f="photo">Photographie</button>
+    </div>
+    <div class="z-cases"><a class="z-case" data-c="branding" href="brandbook-amori.html"><span class="z-case__img"><img src="assets/work/shelf/advertising.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Branding</small><b>Amori</b><span>Une marque de glaces joyeuse, du logo au pot. Brand book de 16 pages.</span></span></a><a class="z-case" data-c="social" href="work.html#mfc-social"><span class="z-case__img"><img src="assets/work/mfc/social/mfc-sm-01.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Réseaux sociaux, photo, mascotte</small><b>MFC</b><span>Shooting en restaurant et création de la poule MFC, héroïne des Reels.</span></span></a><a class="z-case" data-c="web" href="website-argan.html"><span class="z-case__img"><img src="assets/work/argan/argan-desktop-poster.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Site web</small><b>O&amp;S Arganique</b><span>Site vitrine et boutique pour une coopérative d’argan.</span></span></a><a class="z-case" data-c="branding social" href="brandbook-arch.html"><span class="z-case__img"><img src="assets/work/ring/arch-social.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Branding, réseaux sociaux</small><b>ARCH</b><span>Aluminium, verre et miroirs : brand book de 15 pages, puis lancement du compte Instagram.</span></span></a><a class="z-case" data-c="web" href="website-mfc.html"><span class="z-case__img"><img src="assets/work/mfc/mfc-desktop-poster.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Menu digital</small><b>MFC</b><span>Le menu du restaurant sur téléphone, clair et rapide.</span></span></a><a class="z-case" data-c="web" href="website-zakaria-habbad.html"><span class="z-case__img"><img src="assets/work/zh/zh-desktop-poster.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Portfolio</small><b>Zakaria Habbad</b><span>Le site d’un photographe : voyages, portraits et lieux.</span></span></a><a class="z-case" data-c="branding" href="brandbook-vtc.html"><span class="z-case__img"><img src="assets/work/books/vtc.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Branding</small><b>VTC</b><span>Visionary Talks &amp; Cards : une identité en 18 pages.</span></span></a><a class="z-case" data-c="photo" href="photographie.html#insolance"><span class="z-case__img"><img src="assets/photos/bande-07.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Photographie</small><b>Insolance</b><span>Sandales et mules photographiées portées et en détail.</span></span></a><a class="z-case" data-c="photo" href="photographie.html#artisania"><span class="z-case__img"><img src="assets/photos/bande-04.jpg" alt="" loading="lazy" decoding="async"></span><span class="z-case__t"><small>Photographie</small><b>Artisania</b><span>Objets de décoration en pierre et intérieurs.</span></span></a></div>
+    <p class="z-center"><a class="z-btn z-btn--line" href="work.html">Voir tout le portfolio</a></p>
   </div>
 </section>
 
-<!-- ============================================= -->
-<!-- 04 — RÉALISATIONS                               -->
-<!-- ============================================= -->
-<section class="portfolio" id="portfolio">
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <div class="marquee-group"><span>Automatisation IA</span><i class="marquee-dot" aria-hidden="true"></i><span>Marketing digital</span><i class="marquee-dot" aria-hidden="true"></i><span>Développement web</span><i class="marquee-dot" aria-hidden="true"></i></div>
-      <div class="marquee-group"><span>Automatisation IA</span><i class="marquee-dot" aria-hidden="true"></i><span>Marketing digital</span><i class="marquee-dot" aria-hidden="true"></i><span>Développement web</span><i class="marquee-dot" aria-hidden="true"></i></div>
-    </div>
-  </div>
-
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <p class="section-kicker section-kicker--num"><span>04</span> Réalisations</p>
-      <h2 class="section-title">Trois catégories, un seul standard d'exigence.</h2>
-      <p class="section-desc">Branding, sites web et réseaux sociaux&nbsp;: survolez une catégorie pour l’ouvrir, cliquez pour découvrir nos réalisations.</p>
-    </div>
-
-    <div class="shelf" data-shelf data-reveal>
-      <a class="shelf__item shelf__item--info-strong is-active" href="work.html#realisations" style="--i:0">
-        <span class="shelf__head"><span class="shelf__num">01</span><span class="shelf__name">Branding</span></span>
-        <span class="shelf__panel">
-          <img src="assets/work/shelf/branding-illustration.jpg" width="1381" height="707" alt="Branding — illustration colorée : identités de marque" loading="lazy" decoding="async">
-          <span class="shelf__spine" aria-hidden="true">Branding</span>
-          <span class="shelf__info"><span class="shelf__cat">Branding</span><span class="shelf__title">Identités de marque en cours de publication</span><span class="shelf__desc">VTC, Amori, ARCH : logos et brand books</span><span class="shelf__cta">Voir la catégorie <span aria-hidden="true">→</span></span></span>
-        </span>
-      </a>
-      <a class="shelf__item" href="work.html#websites" style="--i:1">
-        <span class="shelf__head"><span class="shelf__num">02</span><span class="shelf__name">Websites</span></span>
-        <span class="shelf__panel">
-          <img src="assets/work/shelf/websites-phone.jpg" width="729" height="701" alt="Websites — site web affiché sur smartphone" loading="lazy" decoding="async">
-          <span class="shelf__spine" aria-hidden="true">Websites</span>
-          <span class="shelf__info"><span class="shelf__cat">Websites</span><span class="shelf__title">Sites livrés, bientôt documentés</span><span class="shelf__desc">Menu digital MFC, portfolio de Zakaria Habbad</span><span class="shelf__cta">Voir la catégorie <span aria-hidden="true">→</span></span></span>
-        </span>
-      </a>
-      <a class="shelf__item shelf__item--info-strong" href="work.html#mfc-social" style="--i:2">
-        <span class="shelf__head"><span class="shelf__num">03</span><span class="shelf__name">Social Media</span></span>
-        <span class="shelf__panel">
-          <img src="assets/work/shelf/social-portrait.jpg" width="1000" height="636" alt="Social Media — portrait lumineux, contenu pour les réseaux sociaux" loading="lazy" decoding="async">
-          <span class="shelf__spine" aria-hidden="true">Social Media</span>
-          <span class="shelf__info"><span class="shelf__cat">Social Media</span><span class="shelf__title">Comptes gérés, résultats à venir</span><span class="shelf__desc">Shootings, mascotte, reels et carrousels</span><span class="shelf__cta">Voir la catégorie <span aria-hidden="true">→</span></span></span>
-        </span>
-      </a>
-    </div>
-
-    <a href="work.html" class="portfolio-see-all">Voir tout le portfolio <span aria-hidden="true">→</span></a>
+<!-- FILMS -->
+<section class="z-sec" id="films">
+  <div class="z-wrap">
+    <div class="z-head"><h2>Notre travail en mouvement</h2></div>
+    <div class="z-films"><figure class="z-film "><div><video src="assets/video/koko-kombucha.mp4" poster="assets/video/koko-kombucha-poster.jpg" preload="none" playsinline></video><button type="button" aria-label="Lire la vidéo Koko Kombucha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button></div><figcaption><b>Koko Kombucha</b><span>Film publicitaire</span></figcaption></figure><figure class="z-film z-film--haut"><div><video src="assets/work/mfc/social/mfc-mascotte.mp4" poster="assets/work/mfc/social/mfc-mascotte-poster.jpg" preload="none" playsinline></video><button type="button" aria-label="Lire la vidéo Mascotte MFC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button></div><figcaption><b>Mascotte MFC</b><span>Personnage animé pour les Reels</span></figcaption></figure><figure class="z-film "><div><video src="assets/video/new-express.mp4" poster="assets/video/new-express-poster.jpg" preload="none" playsinline></video><button type="button" aria-label="Lire la vidéo New Express"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button></div><figcaption><b>New Express</b><span>Film d’entreprise, réalisé par Zakaria Habbad</span></figcaption></figure></div>
   </div>
 </section>
 
-<!-- ============================================= -->
-<!-- CRM — vortex 3D de captures (données d'exemple) + vue détaillée -->
-<!-- ============================================= -->
-<section class="crm" id="crm" aria-label="CRM sur mesure">
-  <div class="crm-head container">
-    <p class="section-kicker">CRM</p>
-    <p class="crm-head__lead">Des CRM sur mesure, pensés pour la façon dont votre équipe travaille. Faites tourner, cliquez sur un écran.</p>
-  </div>
-
-  <div class="crm-vortex" data-crm-vortex>
-    <div class="crm-burst" aria-hidden="true"></div>
-    <div class="crm-cards" role="list"></div>
-    <div class="crm-front" aria-live="polite">
-      <span class="crm-front__crm"><i></i><span></span></span>
-      <span class="crm-front__title"></span>
+<!-- ÉQUIPE -->
+<section class="z-sec" id="equipe">
+  <div class="z-wrap z-team">
+    <div>
+      <h2>Votre équipe marketing, déjà au complet</h2>
+      <p>Pas besoin de coordonner un designer, un développeur et un community manager. Tout le monde travaille ici, sur le même plan.</p>
+      <img src="assets/images/equipe-azora.jpg" alt="Cinq personnes de dos dans un studio photo, face au logo Azora Studio" width="1130" height="736" loading="lazy" decoding="async">
+      <details><summary><span><b>Un seul point de contact</b></span></summary><p>Des échanges réguliers par WhatsApp ou email, et des validations par étapes.</p></details><details><summary><span><b>Réponse sous 24 h ouvrées</b></span></summary><p>Vous écrivez, nous revenons vers vous avec un premier avis concret.</p></details><details><summary><span><b>Vos fichiers vous appartiennent</b></span></summary><p>Une fois le projet livré et réglé, logo, site et visuels sont à vous.</p></details><details><summary><span><b>Rien à préparer</b></span></summary><p>Vous n’avez ni photos ni textes ? Nos pôles photo, vidéo et rédaction les produisent.</p></details>
     </div>
-    <p class="crm-hint" aria-hidden="true">Glissez pour faire tourner · cliquez pour ouvrir</p>
-
-    <div class="crm-detail" role="dialog" aria-modal="false" aria-labelledby="crmDetailTitle" hidden>
-      <button class="crm-detail__close" type="button" aria-label="Fermer">×</button>
-      <figure class="crm-detail__media">
-        <span class="crm-detail__chip"><i></i><span></span></span>
-        <img src="" alt="" width="1200" height="750" decoding="async">
-      </figure>
-      <div class="crm-detail__body">
-        <p class="crm-detail__kicker"></p>
-        <h3 class="crm-detail__title" id="crmDetailTitle"></h3>
-        <p class="crm-detail__sub"></p>
-        <p class="crm-detail__desc"></p>
-        <div class="crm-detail__stats"></div>
-        <div class="crm-detail__tags"></div>
-        <div class="crm-detail__foot">
-          <a class="crm-detail__open" href="#" target="_blank" rel="noopener">Ouvrir le CRM <span aria-hidden="true">↗</span></a>
-          <span class="crm-detail__nav">
-            <button type="button" class="crm-detail__prev" aria-label="Écran précédent">‹</button>
-            <button type="button" class="crm-detail__next" aria-label="Écran suivant">›</button>
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-  <p class="crm-note container">Captures réalisées avec des données d'exemple. Les CRM en ligne sont réservés aux équipes, avec connexion.</p>
-</section>
-
-<section class="journal" id="journal">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <p class="section-kicker">Journal</p>
-      <h2 class="section-title">Nos idées sur le marketing et l’IA.</h2>
-    </div>
-    <a class="journal-card" href="article-agences-ia.html" data-reveal>
-      <span class="journal-card__img"><img src="assets/images/journal-affiches.jpg" width="1600" height="900" alt="" loading="lazy" decoding="async"></span>
-      <span class="journal-card__body">
-        <span class="journal-card__title" role="heading" aria-level="3">Pourquoi le rôle des agences doit être repensé à l’ère de l’IA</span>
-        <span class="journal-card__meta">31.10.2026 | ARTICLE DE BLOG</span>
-      </span>
-    </a>
+    <ol class="z-line"><li><h3>Votre interlocuteur</h3><p>Il suit le projet du premier appel au dernier rapport. Vous ne répétez jamais votre brief.</p></li><li><h3>La stratégie</h3><p>Elle fixe la cible, le message, les canaux et les objectifs avant toute production.</p></li><li><h3>La direction artistique</h3><p>Elle tient une seule ligne visuelle, du logo à la dernière publicité.</p></li><li><h3>La photo et la vidéo</h3><p>Tournages sur place, portraits, produits, Reels et films publicitaires.</p></li><li><h3>Le web et l’IA</h3><p>Sites rapides, agents WhatsApp, CRM et automatisations.</p></li><li><h3>La publicité et la mesure</h3><p>Campagnes, suivi des résultats et ajustements continus.</p></li></ol>
   </div>
 </section>
 
-<!-- ============================================= -->
-<!-- 05 — OFFRES / PACKS                             -->
-<!-- ============================================= -->
-<section class="pricing" id="offres">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <p class="section-kicker section-kicker--num"><span>05</span> Les offres</p>
-      <h2 class="section-title">Des formules adaptées à chaque étape</h2>
-      <p class="section-desc">Chaque accompagnement est chiffré sur devis, selon vos objectifs et vos priorités — voici les trois points de départ les plus fréquents.</p>
+<!-- IA -->
+<section class="z-sec" id="ia">
+  <span id="crm" class="z-ancre"></span>
+  <div class="z-wrap z-ai">
+    <div>
+      <h2>L’IA travaille, votre équipe respire</h2>
+      <p>Nous automatisons ce qui se répète. Les décisions et la création restent humaines.</p>
+      <div class="z-tabs z-tabs--left" role="tablist" aria-label="Usages de l’IA" id="iaTabs"></div>
+      <div id="iaPanel" role="tabpanel" aria-live="polite"><h3></h3><p></p><ul></ul></div>
     </div>
-
-    <div class="pricing-grid">
-      <article class="pricing-card" data-reveal>
-        <h3 class="pricing-name">Foundation</h3>
-        <p class="pricing-for">Poser des bases solides : identité, site et présence sociale.</p>
-        <p class="pricing-price">Sur devis</p>
-        <ul class="pricing-features">
-          <li>Branding &amp; identité visuelle</li>
-          <li>Site vitrine one-page</li>
-          <li>Mise en place des réseaux sociaux</li>
-          <li>Accompagnement au lancement</li>
-        </ul>
-        <a href="contact.html" class="btn btn--outline btn--full">Demander un devis</a>
-      </article>
-
-      <article class="pricing-card pricing-card--featured" data-reveal>
-        <span class="pricing-badge">Le plus demandé</span>
-        <h3 class="pricing-name">Growth</h3>
-        <p class="pricing-for">Construire une acquisition régulière et mesurable.</p>
-        <p class="pricing-price">Sur devis</p>
-        <ul class="pricing-features">
-          <li>Site professionnel complet</li>
-          <li>Social Media Management &amp; contenu mensuel</li>
-          <li>Publicité digitale (Meta &amp; Google Ads)</li>
-          <li>SEO &amp; reporting de performance</li>
-        </ul>
-        <a href="contact.html" class="btn btn--primary btn--full">Demander un devis</a>
-      </article>
-
-      <article class="pricing-card" data-reveal>
-        <h3 class="pricing-name">Full Scale</h3>
-        <p class="pricing-for">Une prise en charge complète, du positionnement à la croissance.</p>
-        <p class="pricing-price">Sur devis</p>
-        <ul class="pricing-features">
-          <li>Stratégie marketing &amp; direction créative</li>
-          <li>Production complète (web, contenu, vidéo, photo)</li>
-          <li>Media buying &amp; génération de leads</li>
-          <li>Analytics, reporting et optimisation continue</li>
-        </ul>
-        <a href="contact.html" class="btn btn--outline btn--full">Demander un devis</a>
-      </article>
-    </div>
+    <div class="z-ring"><canvas data-fils="anneau" aria-hidden="true"></canvas><p><b id="iaBig"></b><span id="iaSmall"></span></p></div>
   </div>
 </section>
 
-<!-- ============================================= -->
-<!-- 06 — POURQUOI TRAVAILLER AVEC MOI               -->
-<!-- ============================================= -->
-<section class="why">
-  <div class="marquee marquee--reverse marquee--outline" aria-hidden="true">
-    <div class="marquee-track">
-      <div class="marquee-group"><span>Pourquoi Azora</span><i class="marquee-dot" aria-hidden="true"></i><span>Pourquoi Azora</span><i class="marquee-dot" aria-hidden="true"></i><span>Pourquoi Azora</span><i class="marquee-dot" aria-hidden="true"></i></div>
-      <div class="marquee-group"><span>Pourquoi Azora</span><i class="marquee-dot" aria-hidden="true"></i><span>Pourquoi Azora</span><i class="marquee-dot" aria-hidden="true"></i><span>Pourquoi Azora</span><i class="marquee-dot" aria-hidden="true"></i></div>
-    </div>
-  </div>
+<!-- APPEL -->
+<section class="z-band">
+  <div class="z-wrap"><div><h2>Quel objectif en premier ?</h2><p>Plus de réservations, plus de messages ou une image neuve : dites-nous lequel.</p></div>
+  <canvas data-fils="bande" aria-hidden="true"></canvas><a class="z-btn" href="#contact">Réserver un appel gratuit<i aria-hidden="true"></i></a></div>
+</section>
 
-  <div class="container why-inner">
-    <div class="why-copy" data-reveal>
-      <p class="section-kicker section-kicker--num"><span>06</span> Pourquoi Azora</p>
-      <h2 class="section-title">Une agence, pas une addition de prestataires</h2>
-      <p class="section-desc">Séparer branding, site, contenu et publicité entre plusieurs prestataires crée des incohérences. Nous pilotons les 16 expertises sous une seule stratégie, avec un seul interlocuteur responsable du résultat.</p>
-    </div>
+<!-- SERVICES -->
+<section class="z-sec" id="services">
+  <div class="z-wrap"><div class="z-head"><h2>16 expertises, une seule agence</h2><p>Prenez un service seul ou combinez-les dans un même plan.</p></div></div>
+  <canvas class="z-svcwave" data-fils="services" aria-hidden="true"></canvas>
+  <div class="z-wrap z-svc"><div><h3>Attirer de nouveaux clients</h3><details><summary><span><b>Publicité en ligne</b></span></summary><p>Campagnes Meta, Google et TikTok. <a href="service-advertising-paid-media.html">Voir le service</a></p></details><details><summary><span><b>Achat média</b></span></summary><p>Des budgets placés là où ils rapportent. <a href="service-media-buying.html">Voir le service</a></p></details><details><summary><span><b>SEO et visibilité</b></span></summary><p>Être trouvé sur Google et Maps. <a href="service-seo-web-visibility.html">Voir le service</a></p></details><details><summary><span><b>Marketing d’influence</b></span></summary><p>Des créateurs choisis et des campagnes suivies. <a href="service-influencer-marketing.html">Voir le service</a></p></details><details><summary><span><b>Réseaux sociaux</b></span></summary><p>Calendrier, publication et communauté. <a href="service-social-media-management.html">Voir le service</a></p></details></div><div><h3>Donner envie d’acheter</h3><details><summary><span><b>Branding et identité</b></span></summary><p>Logo, couleurs, typographies et brand book. <a href="service-branding-identity.html">Voir le service</a></p></details><details><summary><span><b>Sites web</b></span></summary><p>Vitrine, boutique ou page de vente. <a href="service-web-design-development.html">Voir le service</a></p></details><details><summary><span><b>Photographie</b></span></summary><p>Produits, équipes et lieux mis en valeur. <a href="service-photography.html">Voir le service</a></p></details><details><summary><span><b>Vidéo et montage</b></span></summary><p>Films publicitaires, Reels et interviews. <a href="service-videography-video-editing.html">Voir le service</a></p></details><details><summary><span><b>Création de contenu</b></span></summary><p>Reels, carrousels et visuels de marque. <a href="service-content-creation.html">Voir le service</a></p></details><details><summary><span><b>Copywriting</b></span></summary><p>Des textes clairs qui donnent envie. <a href="service-copywriting.html">Voir le service</a></p></details></div><div><h3>Faire durer la croissance</h3><details><summary><span><b>Stratégie marketing</b></span></summary><p>Positionnement, cibles et plan d’action. <a href="service-marketing-strategy.html">Voir le service</a></p></details><details><summary><span><b>Génération de leads</b></span></summary><p>Des contacts qualifiés et suivis. <a href="service-lead-generation-sales.html">Voir le service</a></p></details><details><summary><span><b>Analytics et performance</b></span></summary><p>Tableaux de bord et décisions chiffrées. <a href="service-analytics-performance.html">Voir le service</a></p></details><details><summary><span><b>Direction créative</b></span></summary><p>Une ligne artistique pour tous vos supports. <a href="service-creative-direction.html">Voir le service</a></p></details><details><summary><span><b>Communication corporate</b></span></summary><p>Image de marque et relations institutionnelles. <a href="service-corporate-communication.html">Voir le service</a></p></details></div></div>
+</section>
 
-    <div class="why-grid">
-      <div class="why-card" data-reveal>
-        <span class="why-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>
-        </span>
-        <h3>Direction créative intégrée</h3>
-        <p>Une seule ligne artistique, du logo jusqu'à la dernière publicité diffusée.</p>
-      </div>
-      <div class="why-card" data-reveal>
-        <span class="why-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
-        </span>
-        <h3>Stratégie avant exécution</h3>
-        <p>Chaque livrable répond à un objectif business défini en amont, jamais à une mode.</p>
-      </div>
-      <div class="why-card" data-reveal>
-        <span class="why-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
-        </span>
-        <h3>Aucun standard générique</h3>
-        <p>Chaque plan est construit pour votre marché, votre budget et votre marque — jamais copié-collé.</p>
-      </div>
-      <div class="why-card" data-reveal>
-        <span class="why-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6"/><circle cx="12" cy="7" r="4"/></svg>
-        </span>
-        <h3>Suivi continu, pas une livraison ponctuelle</h3>
-        <p>Nous restons sur les résultats après le lancement : optimisation, reporting, ajustement.</p>
-      </div>
-    </div>
+<!-- MÉTHODE -->
+<section class="z-sec" id="methode">
+  <div class="z-wrap">
+    <div class="z-head"><h2>Pas encore décidé ? Commencez par un plan.</h2><p>Le premier échange est gratuit et sans engagement. Voici la suite.</p></div>
+    <ol class="z-steps"><li><small>Étape 1</small><h3>Découvrir</h3><p>Nous analysons votre marché, vos concurrents et votre présence actuelle.</p></li><li><small>Étape 2</small><h3>Planifier</h3><p>Vous recevez un plan écrit, chiffré et classé par priorité.</p></li><li><small>Étape 3</small><h3>Créer</h3><p>Nous produisons, vous validez étape par étape.</p></li><li><small>Étape 4</small><h3>Lancer</h3><p>Mise en ligne suivie, avec la mesure active dès le premier jour.</p></li><li><small>Étape 5</small><h3>Faire grandir</h3><p>Nous gardons ce qui marche et nous le poussons.</p></li></ol>
+    <p class="z-center"><a class="z-btn" href="#contact">Demander mon premier échange<i aria-hidden="true"></i></a></p>
   </div>
 </section>
 
-<section class="marquee-band" aria-label="Contact">
-  <div class="marquee marquee--big" aria-hidden="true">
-    <div class="marquee-track">
-      <div class="marquee-group"><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i></div>
-      <div class="marquee-group"><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i><span>Parlons de votre projet</span><i class="marquee-dot" aria-hidden="true"></i></div>
-    </div>
+<!-- OFFRES -->
+<section class="z-sec" id="offres">
+  <div class="z-wrap">
+    <div class="z-head"><h2>Trois points de départ</h2><p>Chaque devis est ajusté à votre activité, vos objectifs et votre budget.</p></div>
+    <div class="z-offers"><article><h3>Foundation</h3><p>Poser des bases solides.</p><ul><li>Branding et identité visuelle</li><li>Site vitrine d’une page</li><li>Mise en place des réseaux sociaux</li><li>Accompagnement au lancement</li></ul><a href="#contact" data-offre="Foundation">Demander un devis Foundation</a></article><article class="on"><h3>Growth</h3><p>Attirer des clients chaque mois.</p><ul><li>Site professionnel complet</li><li>Réseaux sociaux et contenu mensuel</li><li>Publicité Meta et Google</li><li>SEO et rapport de performance</li></ul><a href="#contact" data-offre="Growth">Demander un devis Growth</a></article><article><h3>Full Scale</h3><p>Confier tout votre marketing.</p><ul><li>Stratégie et direction créative</li><li>Web, contenu, vidéo et photo</li><li>Achat média et génération de leads</li><li>Mesure et optimisation continues</li></ul><a href="#contact" data-offre="Full Scale">Demander un devis Full Scale</a></article></div>
   </div>
-  <a href="contact.html" class="talk-photo talk-anim" data-reveal aria-label="Let's talk : parlons de votre projet avec Azora Studio">
+</section>
+
+<!-- CONTACT -->
+<section class="z-contact" id="contact">
+  <div class="z-wrap">
+    <div>
+      <h2>Prêt à lancer votre marque ?</h2>
+      <p>Parlez-nous de votre activité et de ce que vous voulez obtenir.</p>
+      <h3>Pendant le premier échange</h3>
+      <ul><li>Vous nous expliquez votre activité et vos priorités.</li><li>Nous regardons ce qui freine vos ventes aujourd’hui.</li><li>Vous repartez avec une première direction claire.</li></ul>
+      <p class="z-coord"><a href="https://wa.me/212660147345" target="_blank" rel="noopener">WhatsApp +212 6 60 14 73 45</a><a href="mailto:contact@azorastudio.ma">contact@azorastudio.ma</a><span>Agadir, Maroc</span></p>
+    </div>
+    <form id="azForm">
+      <h3>Parlons de votre projet</h3>
+      <label for="fNom">Votre nom</label><input id="fNom" name="nom" autocomplete="name" required>
+      <label for="fAct">Votre activité</label><input id="fAct" name="activite" placeholder="Restaurant, boutique, clinique…" required>
+      <label for="fBes">Votre besoin</label>
+      <select id="fBes" name="besoin"><option>Je ne sais pas encore</option><option>Réseaux sociaux</option><option>Branding</option><option>Site web</option><option>Publicité</option><option>Photo et vidéo</option><option>Automatisation IA</option><option>Offre Foundation</option><option>Offre Growth</option><option>Offre Full Scale</option></select>
+      <label for="fMsg">Votre message (facultatif)</label><textarea id="fMsg" name="message" rows="3"></textarea>
+      <button class="z-btn" type="submit">Continuer sur WhatsApp<i aria-hidden="true"></i></button>
+      <p id="azStatus" role="status">Votre message s’ouvre dans WhatsApp, prêt à envoyer.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="z-sec" id="faq">
+  <div class="z-wrap">
+    <div class="z-faqh"><h2>Questions fréquentes</h2><a class="z-btn z-btn--line" href="faq.html">Voir toute la FAQ</a></div>
+    <div class="z-faq"><details><summary><span><b>Quels services propose Azora ?</b></span></summary><p>16 expertises : stratégie, branding, web, réseaux sociaux, photo, vidéo, rédaction, publicité, SEO, génération de leads et communication corporate. Chaque service est disponible seul ou combiné.</p></details><details><summary><span><b>Puis-je commencer avec un seul service ?</b></span></summary><p>Oui. Vous pouvez démarrer avec un site, un branding ou une gestion de réseaux sociaux, puis élargir quand les premiers résultats sont là.</p></details><details><summary><span><b>Combien coûte un projet ?</b></span></summary><p>Chaque devis est établi sur mesure selon le périmètre réel. Le premier échange, pour cadrer votre besoin, est toujours gratuit.</p></details><details><summary><span><b>Peut-on démarrer avec un petit budget ?</b></span></summary><p>Oui. La formule Foundation pose des bases solides avec un budget maîtrisé, et vous montez en puissance ensuite.</p></details><details><summary><span><b>Combien de temps prend un projet ?</b></span></summary><p>Un site vitrine prend en général 1 à 3 semaines, une identité de marque 2 à 4 semaines. Le calendrier précis est fixé ensemble dès le brief.</p></details><details><summary><span><b>Gérez-vous le budget publicitaire ?</b></span></summary><p>Oui : structure des campagnes, enchères, optimisation continue et rapport sur le retour réel.</p></details><details><summary><span><b>Comment mesurez-vous les résultats ?</b></span></summary><p>Avec un suivi installé dès le lancement, des objectifs définis en amont et un rapport régulier, sans jargon.</p></details><details><summary><span><b>Avec quels secteurs travaillez-vous ?</b></span></summary><p>Des entrepreneurs, des marques en croissance et des PME de secteurs variés au Maroc. Restauration, sport, beauté, artisanat et événementiel figurent dans notre portfolio.</p></details></div>
+  </div>
+</section>
+
+<!-- MAROC -->
+<section class="z-sec" id="maroc">
+  <div class="z-wrap">
+    <div class="z-head"><h2>Basés à Agadir, en tournage partout au Maroc</h2><p>Les images de Zakaria Habbad, photographe d’Azora Studio.</p></div>
+    <div class="z-places"><a href="photographie.html"><img src="assets/photo-covers/maghreb-marrakesh-2024.jpg" alt="" loading="lazy" decoding="async"><b>Marrakech</b></a><a href="photographie.html"><img src="assets/photo-covers/maghreb-fes-2025.jpg" alt="" loading="lazy" decoding="async"><b>Fès</b></a><a href="photographie.html"><img src="assets/photo-covers/maghreb-rabat-chellah.jpg" alt="" loading="lazy" decoding="async"><b>Rabat</b></a><a href="photographie.html"><img src="assets/photo-covers/maghreb-mogador-walk.jpg" alt="" loading="lazy" decoding="async"><b>Essaouira</b></a><a href="photographie.html"><img src="assets/photo-covers/maghreb-semara.jpg" alt="" loading="lazy" decoding="async"><b>Smara</b></a><a href="photographie.html"><img src="assets/photo-covers/maghreb-sahara.jpg" alt="" loading="lazy" decoding="async"><b>Sahara</b></a></div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section class="z-sec z-journal" id="journal">
+  <div class="z-wrap">
+    <a href="article-agences-ia.html"><img src="assets/images/journal-affiches.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async"><span><small>Journal, 31 octobre 2026</small><b>Pourquoi le rôle des agences doit être repensé à l’ère de l’IA</b><u>Lire l’article</u></span></a>
+  </div>
+</section>
+
+<!-- LET'S TALK -->
+<section class="z-talk" aria-label="Contact">
+  <a href="#contact" class="talk-photo talk-anim" data-reveal aria-label="Let's talk : parlons de votre projet avec Azora Studio">
     <div class="lt" data-lt aria-hidden="true">
       <img class="lt__logo" src="assets/images/azora-logo-white.svg" alt="" width="200" height="24">
       <div class="lt__words lt__words--a"><span>LET'S</span><span>TALK!</span></div>
@@ -445,27 +269,6 @@
     </div>
   </a>
 </section>
-
-<!-- Fin de page : dernière question -->
-<section class="sp-contact" id="question" data-spiral="contact">
-  <div class="container">
-    <div class="sp-contact__head">
-      <h2 class="sp-title">Encore des <br><em><b>questions</b> ?</em></h2>
-      <a class="sp-contact__go" href="contact.html" aria-label="Aller à la page contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-    </div>
-    <a class="sp-contact__bar" href="mailto:contact@azorastudio.ma"><span>Posez-nous votre question</span><b>contact@azorastudio.ma</b></a>
-    <ul class="sp-contact__tags">
-      <li><a href="service-marketing-strategy.html">Stratégie</a></li>
-      <li><a href="service-branding-identity.html">Branding</a></li>
-      <li><a href="service-web-design-development.html">Sites web</a></li>
-      <li><a href="service-social-media-management.html">Réseaux sociaux</a></li>
-      <li><a href="service-advertising-paid-media.html">Publicité</a></li>
-      <li><a href="service-seo-web-visibility.html">SEO</a></li>
-      <li><a href="service-photography.html">Photographie</a></li>
-    </ul>
-  </div>
-</section>
-
 </main>
 
 <!-- ============================================= -->
@@ -481,7 +284,7 @@
         </svg>
         <span class="brand-name">azora studio</span>
       </a>
-      <p class="footer-tagline">Agence de marketing, branding et création digitale basée à Agadir — 16 expertises, un seul interlocuteur, une stratégie cohérente du positionnement jusqu'à la croissance.</p>
+      <p class="footer-tagline">Agence de marketing, branding et création digitale basée à Agadir : 16 expertises, un seul interlocuteur, une stratégie cohérente du positionnement jusqu'à la croissance.</p>
     </div>
 
     <div class="footer-col">
@@ -512,15 +315,12 @@
 <!-- Barre CTA sticky mobile -->
 <div class="mobile-cta-bar">
   <a href="https://wa.me/212660147345" target="_blank" rel="noopener" class="mobile-cta mobile-cta--ghost">WhatsApp</a>
-  <a href="contact.html" class="mobile-cta mobile-cta--primary">Start a Project</a>
+  <a href="#contact" class="mobile-cta mobile-cta--primary">Réserver un appel</a>
 </div>
 
-<script src="./main.js?v=azora4" defer></script>
+<script src="./main.js?v=azora5" defer></script>
 <script src="./mega-menu.js?v=4" defer></script>
-<script src="./crm-vortex.js?v=1" defer></script>
 <script src="./lets-talk.js?v=1" defer></script>
-<script src="./hero-experience.js" defer></script>
-<script src="./portfolio-shelf.js" defer></script>
-<script src="./spiral.js?v=3" defer></script>
+<script src="./accueil.js?v=1" defer></script>
 </body>
 </html>

@@ -124,23 +124,33 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* ---------- 5. Formulaires de contact ---------- */
-  const contactForms = document.querySelectorAll(".contact-form, .contact-page-form");
-
-  contactForms.forEach((form) => {
+  /* ---------- 5. Formulaire de contact : ouvre WhatsApp avec le message prêt ---------- */
+  document.querySelectorAll(".contact-form, .contact-page-form").forEach((form) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
-      const submitBtn = form.querySelector("button[type='submit']");
-      if (!submitBtn) return;
-      const originalHTML = submitBtn.innerHTML;
-      submitBtn.textContent = "Message envoyé ✓";
-      submitBtn.disabled = true;
+      const champs = [["name", "Nom"], ["company", "Entreprise"], ["email", "Email"], ["phone", "Téléphone"], ["service", "Service"], ["budget", "Budget"]];
+      const val = (n) => { const c = form.elements.namedItem(n); return c ? c.value.trim() : ""; };
+      const lignes = champs.filter(([n]) => val(n)).map(([n, l]) => l + " : " + val(n));
+      const texte = "Bonjour Azora, je souhaite parler de mon projet.\n\n" + lignes.join("\n") + (val("message") ? "\n\n" + val("message") : "");
 
-      setTimeout(() => {
-        submitBtn.innerHTML = originalHTML;
-        submitBtn.disabled = false;
-        form.reset();
-      }, 2500);
+      const lien = document.createElement("a");
+      lien.href = "https://wa.me/212660147345?text=" + encodeURIComponent(texte);
+      lien.target = "_blank";
+      lien.rel = "noopener";
+      lien.textContent = "Ouvrir WhatsApp";
+      lien.style.cssText = "font-weight:700;text-decoration:underline";
+
+      let info = form.querySelector(".form-info");
+      if (!info) {
+        info = document.createElement("p");
+        info.className = "brief-privacy form-info";
+        info.setAttribute("role", "status");
+        info.style.cssText = "margin-top:16px;font-size:15px;color:#2E3034";
+        form.querySelector("button[type='submit']").after(info);
+      }
+      info.textContent = "Appuyez sur Envoyer dans WhatsApp pour nous transmettre le message. Rien ne s’est ouvert ? ";
+      info.append(lien);
+      lien.click();
     });
   });
 
