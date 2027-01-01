@@ -26,7 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wdth,wght@0,6..12,75..125,300..800;1,6..12,75..125,300..800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="styles.css?v=azora19">
-<link rel="stylesheet" href="accueil.css?v=6">
+<link rel="stylesheet" href="accueil.css?v=7">
 </head>
 <body class="np">
 
@@ -112,30 +112,20 @@
   </div>
 </section>
 
-<!-- SIMULATEUR -->
-<section class="z-sec z-sim" id="simulateur">
-  <div class="z-wrap">
-    <div class="z-head"><h2>De la publicité au client</h2><p>Choisissez votre activité et voyez ce que devient chaque dirham investi.</p></div>
-    <div class="z-tabs" role="tablist" aria-label="Votre activité" id="simTabs"></div>
-    <div class="z-funnel">
-      <ol id="simSteps"></ol>
-      <canvas data-fils="entonnoir" id="simCanvas" aria-hidden="true"></canvas>
+<!-- FILM ERP -->
+<section class="z-sec" id="erp">
+  <div class="z-wrap z-erp">
+    <figure class="z-film z-film--erp"><div><video src="assets/video/azora-erp.mp4" poster="assets/video/azora-erp-poster.jpg" preload="none" playsinline></video><button type="button" aria-label="Lire la vidéo sur l’ERP"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button></div></figure>
+    <div>
+      <h2>Toute votre gestion au même endroit</h2>
+      <p>Stock, ventes, factures, comptabilité : l’ERP les réunit dans un seul système. Notre vidéo vous l’explique en une minute, en darija.</p>
+      <ul>
+        <li><b>Le stock</b><span>Il se met à jour à chaque entrée et à chaque sortie.</span></li>
+        <li><b>Les factures</b><span>La vente devient une facture en un clic.</span></li>
+        <li><b>Le tableau de bord</b><span>Marge, dépenses et caisse en un coup d’œil.</span></li>
+      </ul>
+      <a class="z-btn" href="#contact">Demander une démo<i aria-hidden="true"></i></a>
     </div>
-    <div class="z-simbox">
-      <div class="z-simbox__in">
-        <label for="simBudget">Budget publicitaire par mois <output id="simBudgetO"></output></label>
-        <input type="range" id="simBudget" min="1000" max="20000" step="500" value="3000">
-        <label for="simPanier"><span id="simPanierL"></span> <output id="simPanierO"></output></label>
-        <input type="range" id="simPanier">
-      </div>
-      <dl aria-live="polite">
-        <div><dt>Coût par client</dt><dd id="simCout"></dd></div>
-        <div><dt>Ventes générées</dt><dd id="simCA"></dd></div>
-        <div class="on"><dt>Pour 1 DH investi</dt><dd id="simRet"></dd></div>
-      </dl>
-    </div>
-    <p class="z-note" id="simNote"></p>
-    <p class="z-center"><a class="z-btn" href="#contact">Faire le calcul avec mes chiffres<i aria-hidden="true"></i></a></p>
   </div>
 </section>
 
@@ -314,6 +304,6 @@
 <script src="./main.js?v=azora5" defer></script>
 <script src="./mega-menu.js?v=7" defer></script>
 <script src="./lets-talk.js?v=1" defer></script>
-<script src="./accueil.js?v=2" defer></script>
+<script src="./accueil.js?v=3" defer></script>
 </body>
 </html>

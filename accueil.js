@@ -1,4 +1,4 @@
-/* ACCUEIL AZORA : fils animés, simulateur, onglets IA, filtres, vidéos, formulaire WhatsApp */
+/* ACCUEIL AZORA : fils animés, onglets IA, vidéos, formulaire WhatsApp */
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -11,7 +11,6 @@
     services: { n: [.2, .5, .8], a: [.9, .5, 1, .55], f: 26 },
     bande: { n: [.02, .4, .98], a: [0, .45, 1, 0], f: 16 }
   };
-  const etatEnt = { h: [1, .6, .3, .14] };
 
   function preparer(cv) {
     const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
@@ -48,24 +47,6 @@
     }
     if (o.points) o.n.forEach((p, i) => noeud(c, p * w, cy, i === o.n.length - 1));
   }
-  function entonnoir(s, t) {
-    const { c, w, h } = s, cy = h / 2, P = [.125, .375, .625, .875], H = etatEnt.h, F = 30;
-    c.clearRect(0, 0, w, h); c.strokeStyle = degrade(c, w); c.lineWidth = 1;
-    const larg = p => {
-      if (p <= P[0]) return H[0]; if (p >= P[3]) return H[3];
-      let k = 0; while (p > P[k + 1]) k++;
-      const q = (p - P[k]) / .25, e = q * q * (3 - 2 * q); return H[k] + (H[k + 1] - H[k]) * e;
-    };
-    for (let i = 0; i < F; i++) {
-      const u = i / (F - 1) * 2 - 1; c.globalAlpha = .35 + .45 * Math.abs(u); c.beginPath();
-      for (let x = 0; x <= w + 6; x += 6) {
-        const l = larg(x / w) * h * .42, y = cy + l * (u * .82 + .18 * Math.sin(u * 4 + x / w * 13 - t * 1.1));
-        x ? c.lineTo(x, y) : c.moveTo(x, y);
-      }
-      c.stroke();
-    }
-    P.forEach((p, i) => noeud(c, p * w, cy, i === 3));
-  }
   function anneau(s, t) {
     const { c, w, h } = s, R = Math.min(w, h) / 2;
     c.clearRect(0, 0, w, h); c.strokeStyle = degrade(c, w); c.lineWidth = 1;
@@ -83,7 +64,7 @@
   const toiles = $$("canvas[data-fils]").map(cv => ({ cv, k: cv.dataset.fils, s: null, vu: false, sou: 0 }));
   function dessiner(o, t) {
     if (!o.s || !o.s.w) return;
-    if (o.k === "entonnoir") entonnoir(o.s, t); else if (o.k === "anneau") anneau(o.s, t); else vague(VAGUES[o.k], o.s, t, o.sou);
+    if (o.k === "anneau") anneau(o.s, t); else vague(VAGUES[o.k], o.s, t, o.sou);
   }
   const ro = new ResizeObserver(es => es.forEach(e => { const o = toiles.find(x => x.cv === e.target); o.s = preparer(o.cv); dessiner(o, 2); }));
   const io = new IntersectionObserver(es => { es.forEach(e => { toiles.find(x => x.cv === e.target).vu = e.isIntersecting; }); lancer(); });
@@ -110,35 +91,6 @@
     aller(0);
   }
 
-  /* ---------- 2. Simulateur : modifiez les hypothèses ici ---------- */
-  const SECTEURS = [
-    { nom: "Restaurant ou café", etapes: ["Visites", "Menus consultés", "Réservations", "Tables venues"], clic: 2.5, taux: [.35, .12, .75], l: "Addition moyenne par table", p: [80, 800, 10, 250] },
-    { nom: "Boutique en ligne", etapes: ["Visites", "Produits vus", "Paniers", "Commandes"], clic: 2, taux: [.45, .10, .40], l: "Panier moyen", p: [100, 1500, 50, 300] },
-    { nom: "Services", etapes: ["Visites", "Pages lues", "Demandes", "Clients"], clic: 4, taux: [.30, .12, .25], l: "Prix moyen d’une prestation", p: [300, 10000, 100, 1500] }
-  ];
-  const bud = $("#simBudget"), pan = $("#simPanier"); let sec = SECTEURS[0];
-  const dh = v => nf.format(v) + " DH", pc = v => nf.format(v * 100) + " %";
-  function calculer() {
-    const B = +bud.value, v = [B / sec.clic]; sec.taux.forEach((t, i) => v.push(v[i] * t));
-    const q = v.map(Math.round), ca = q[3] * pan.value;
-    $("#simSteps").innerHTML = sec.etapes.map((e, i) => `<li><span>${e}</span><b>${nf.format(q[i])}</b></li>`).join("");
-    $("#simBudgetO").textContent = dh(B); $("#simPanierO").textContent = dh(pan.value);
-    $("#simCout").textContent = q[3] ? dh(B / q[3]) : "Aucun client"; $("#simCA").textContent = dh(ca);
-    $("#simRet").textContent = (ca / B).toLocaleString("fr-FR", { maximumFractionDigits: 1 }) + " DH";
-    const e = .55 + .45 * Math.sqrt(B / 20000);
-    etatEnt.h = v.map(x => Math.max(.07, Math.pow(x / v[0], .42) * e));
-    if (calme) toiles.filter(o => o.k === "entonnoir").forEach(o => dessiner(o, 2));
-  }
-  if (bud) {
-    onglets($("#simTabs"), SECTEURS.map(s => s.nom), i => {
-      sec = SECTEURS[i]; [pan.min, pan.max, pan.step, pan.value] = sec.p; $("#simPanierL").textContent = sec.l;
-      const [a, b, c] = sec.taux;
-      $("#simNote").textContent = `Exemple de calcul, pas une promesse de résultat. Hypothèses : ${sec.clic.toLocaleString("fr-FR")} DH par visite, puis ${pc(a)}, ${pc(b)} et ${pc(c)} de passage d’une étape à l’autre. Les frais d’agence ne sont pas inclus.`;
-      calculer();
-    });
-    bud.addEventListener("input", calculer); pan.addEventListener("input", calculer);
-  }
-
   /* ---------- 3. Onglets IA ---------- */
   const IA = [
     ["Agent WhatsApp", "Vos clients ont une réponse, même la nuit", "L’agent connaît vos horaires, vos prix et votre menu. Il répond, prend la réservation et vous passe la main si besoin.", ["Questions fréquentes", "Réservations et rendez-vous", "Relance des demandes sans suite"], "24 h/24", "des réponses sur WhatsApp"],
@@ -151,13 +103,6 @@
     $("#iaPanel ul").innerHTML = l.map(x => `<li>${x}</li>`).join("");
     $("#iaBig").textContent = g; $("#iaSmall").textContent = p;
   });
-
-  /* ---------- 4. Filtres des projets ---------- */
-  $$(".z-chips button").forEach(b => b.addEventListener("click", () => {
-    $$(".z-chips button").forEach(x => x.setAttribute("aria-pressed", x === b));
-    $(".z-cases").classList.toggle("f", !!b.dataset.f);
-    $$(".z-case").forEach(c => { c.hidden = !!b.dataset.f && !c.dataset.c.split(" ").includes(b.dataset.f); });
-  }));
 
   /* ---------- 5. Vidéos : une seule à la fois ---------- */
   $$(".z-film").forEach(f => $("button", f).addEventListener("click", e => {
