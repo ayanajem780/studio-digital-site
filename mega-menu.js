@@ -86,7 +86,6 @@
         ['Applications & produits', [
           ['Applications mobiles', 'iOS et Android, simples à utiliser', 'contact.html', 'phone'],
           ['Plateformes SaaS', 'Votre idée transformée en produit', 'contact.html', 'cogs'],
-          ['CRM sur mesure', 'Vos clients, tâches et équipes au même endroit', '/#crm', 'crm'],
           ['Maintenance & hébergement', 'Mises à jour, sauvegardes et sécurité', 'contact.html', 'wrench']
         ]]
       ] },
