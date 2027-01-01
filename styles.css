@@ -4394,3 +4394,8 @@ body:has(.video-hero--full) .site-header.mega-open{ background: #060A26; }
 .sp-cards::after, .sp-contact::after{ content: ""; position: absolute; left: 0; right: 0; height: 180px; z-index: -1; pointer-events: none; }
 .sp-cards::after{ bottom: 0; background: linear-gradient(180deg, rgba(6,10,38,0), #060A26); }
 .sp-contact::after{ top: 0; background: linear-gradient(0deg, rgba(6,10,38,0), #060A26); }
+
+/* WORK : carte vidéo (catégorie Video) */
+.work-card--video{ grid-column: span 2; display: flex; flex-direction: row; justify-content: flex-start; align-items: center; gap: clamp(20px, 3vw, 40px); }
+.work-card--video video{ position: relative; z-index: 1; flex: 0 0 auto; width: clamp(200px, 22vw, 280px); height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 16px; background: #000; }
+@media (max-width: 720px){ .work-card--video{ grid-column: auto; flex-direction: column; align-items: flex-start; } .work-card--video video{ width: 100%; max-width: 340px; } }
