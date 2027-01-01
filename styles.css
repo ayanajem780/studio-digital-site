@@ -1953,7 +1953,7 @@ a.portfolio-card{ display: block; color: inherit; text-decoration: none; cursor:
 .work-filter button.is-active,
 .work-filter button:hover{
     background: var(--ink);
-    color: #fff;
+    color: #060A26;
     border-color: var(--ink);
 }
 
