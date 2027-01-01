@@ -50,7 +50,7 @@
   vids.forEach(function (v) { io.observe(v); });
 })();
 
-/* Bouton son sur les vidéos (ex. mascotte MFC) */
+/* Bouton son sur les vidéos */
 (function () {
   document.querySelectorAll('[data-sound-for]').forEach(function (btn) {
     var v = document.getElementById(btn.getAttribute('data-sound-for'));
