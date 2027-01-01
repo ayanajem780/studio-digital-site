@@ -64,3 +64,19 @@
     });
   });
 })();
+
+/* Carte vidéo de la page Work : le grand bouton lance la lecture */
+(function () {
+  document.querySelectorAll('.work-video button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.parentNode.querySelector('video');
+      v.controls = true; b.remove(); v.focus();
+      v.play().catch(function () {});
+    });
+  });
+  document.querySelectorAll('.work-filter button').forEach(function (f) {
+    f.addEventListener('click', function () {
+      document.querySelectorAll('.work-video video').forEach(function (v) { v.pause(); });
+    });
+  });
+})();
