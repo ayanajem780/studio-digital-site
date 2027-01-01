@@ -166,6 +166,13 @@
     v.play().catch(() => {});
   }));
 
+  /* Film à la une : il apparaît quand on arrive dessus */
+  const une = $(".z-film--une");
+  if (une && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    une.classList.add("attend");
+    new IntersectionObserver((en, io) => { if (en.some(x => x.isIntersecting)) { une.classList.remove("attend"); io.disconnect(); } }, { threshold: .15 }).observe(une);
+  }
+
   /* « Devis gratuit » du menu : vers le formulaire de cette page */
   document.addEventListener("DOMContentLoaded", () => $$(".mega-cta").forEach(a => { a.href = "#contact"; }));
 
