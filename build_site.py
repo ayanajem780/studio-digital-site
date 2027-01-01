@@ -100,7 +100,7 @@ FOOTER = '''<footer class="site-footer">
 </div>
 
 <script src="./main.js?v=azora4" defer></script>
-<script src="./mega-menu.js?v=5" defer></script>'''
+<script src="./mega-menu.js?v=6" defer></script>'''
 
 
 def page(title, description, canonical, active_nav, body, extra_head=""):

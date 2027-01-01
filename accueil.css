@@ -279,3 +279,4 @@
 @media(prefers-reduced-motion:reduce){.z-marq ul{animation:none!important}}
 @media(max-width:600px){.np main h1{font-size:min(8.7vw,44px)}}
 @media(max-width:1199px){.np .site-header .main-nav{background:#0A1036}}
+@media(min-width:1200px) and (max-width:1339px){.np .mega-bar__btn{padding:10px 7px;gap:4px}.np .site-header.has-mega .header-inner{column-gap:12px;padding-left:20px}}

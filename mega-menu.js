@@ -117,6 +117,25 @@
           ['Finance', 'Veille et tâches répétitives automatisées', 'contact.html', 'bank']
         ]]
       ] },
+    { id: 'erp', label: 'ERP & CRM', tag: 'Gestion', title: 'ERP & CRM',
+      desc: 'Un outil de gestion construit autour de votre façon de travailler : clients, ventes, stock et équipe au même endroit.',
+      cta: ['Demander une démo', 'contact.html'],
+      cols: [
+        ['CRM : vos clients', [
+          ['Contacts & clients', 'Chaque client et son historique', 'contact.html', 'users'],
+          ['Suivi des ventes', 'Chaque demande, du premier contact à la signature', 'contact.html', 'funnel'],
+          ['Rendez-vous & planning', 'L\'agenda partagé de votre équipe', 'contact.html', 'calendar'],
+          ['Tâches & relances', 'Qui fait quoi, et pour quand', 'contact.html', 'bell'],
+          ['Tableau de bord', 'Vos chiffres clés sur un seul écran', 'contact.html', 'chart']
+        ]],
+        ['ERP : votre gestion', [
+          ['Devis & factures', 'Créés, envoyés et suivis au même endroit', 'contact.html', 'text'],
+          ['Stock & produits', 'Quantités, entrées et sorties', 'contact.html', 'layers'],
+          ['Achats & fournisseurs', 'Commandes et dépenses suivies', 'contact.html', 'cart'],
+          ['Équipe & accès', 'Un accès adapté à chaque rôle', 'contact.html', 'office'],
+          ['Connexion à vos outils', 'Site, WhatsApp et email reliés', 'contact.html', 'cogs']
+        ]]
+      ] },
     { id: 'brand', label: 'Brand Experience', tag: 'Création', title: 'Brand Experience',
       desc: 'Une identité forte et des contenus de marque cohérents, du logo jusqu\'au dernier film publicitaire.',
       cta: ['Voir nos réalisations', 'work.html'],
