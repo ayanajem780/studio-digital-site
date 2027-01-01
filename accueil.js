@@ -1,15 +1,13 @@
-/* ACCUEIL AZORA : fils animés, onglets IA, vidéos, formulaire WhatsApp */
+/* ACCUEIL AZORA : fils animés, vidéos, formulaire WhatsApp */
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const nf = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 0 });
 
   /* ---------- 1. Fils : bleu, lilas, puis citron à l'arrivée ---------- */
   const COUL = [[0, "#4B5BFF"], [.55, "#8C98FF"], [.8, "#C3C8FF"], [1, "#C8F45A"]];
   const VAGUES = { // noeuds (position 0 à 1), amplitude de chaque fuseau, nombre de fils
     vague: { n: [.14, .38, .62, .86], a: [.9, .55, 1, .5, .72], f: 34, points: true },
-    services: { n: [.2, .5, .8], a: [.9, .5, 1, .55], f: 26 },
-    bande: { n: [.02, .4, .98], a: [0, .45, 1, 0], f: 16 }
+    services: { n: [.2, .5, .8], a: [.9, .5, 1, .55], f: 26 }
   };
 
   function preparer(cv) {
@@ -78,31 +76,6 @@
     hero.cv.addEventListener("pointermove", e => { hero.sou = e.offsetX || 1; });
     hero.cv.addEventListener("pointerleave", () => { hero.sou = 0; });
   }
-
-  /* Onglets accessibles (clic et flèches) */
-  function onglets(boite, noms, choisir) {
-    boite.innerHTML = noms.map(n => `<button type="button" role="tab">${n}</button>`).join("");
-    const b = $$("button", boite);
-    const aller = (i, focus) => { b.forEach((x, k) => { x.setAttribute("aria-selected", k === i); x.tabIndex = k === i ? 0 : -1; }); if (focus) b[i].focus(); choisir(i); };
-    b.forEach((x, i) => {
-      x.addEventListener("click", () => aller(i));
-      x.addEventListener("keydown", e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) aller((i + d + b.length) % b.length, true); });
-    });
-    aller(0);
-  }
-
-  /* ---------- 3. Onglets IA ---------- */
-  const IA = [
-    ["Agent WhatsApp", "Vos clients ont une réponse, même la nuit", "L’agent connaît vos horaires, vos prix et votre menu. Il répond, prend la réservation et vous passe la main si besoin.", ["Questions fréquentes", "Réservations et rendez-vous", "Relance des demandes sans suite"], "24 h/24", "des réponses sur WhatsApp"],
-    ["Contenu", "Plus de visuels, la même identité", "Nous préparons des déclinaisons à partir de vos vraies photos et de votre charte. Une personne valide chaque publication.", ["Déclinaisons par format", "Textes adaptés à chaque réseau", "Publication programmée"], "1 charte", "respectée sur tous vos visuels"],
-    ["CRM et suivi", "Vos chiffres se mettent à jour seuls", "Ventes, demandes et campagnes arrivent dans un tableau de bord que votre équipe comprend.", ["Tableau de bord clair", "Suivi des prospects", "Rapport envoyé automatiquement"], "1 écran", "pour suivre toute l’activité"]
-  ];
-  if ($("#iaTabs")) onglets($("#iaTabs"), IA.map(x => x[0]), i => {
-    const [, t, d, l, g, p] = IA[i];
-    $("#iaPanel h3").textContent = t; $("#iaPanel p").textContent = d;
-    $("#iaPanel ul").innerHTML = l.map(x => `<li>${x}</li>`).join("");
-    $("#iaBig").textContent = g; $("#iaSmall").textContent = p;
-  });
 
   /* ---------- 5. Vidéos : une seule à la fois ---------- */
   $$(".z-film").forEach(f => $("button", f).addEventListener("click", e => {

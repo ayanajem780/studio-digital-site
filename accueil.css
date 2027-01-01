@@ -280,3 +280,19 @@
 .z-erp li b{display:block;font-size:21px}
 .z-erp li span{color:var(--doux)}
 @media(max-width:860px){.z-erp{grid-template-columns:1fr;gap:36px}.z-film--erp{width:100%;max-width:340px;margin:0 auto}}
+
+/* Accueil allégé : titres, images et vidéos d'abord */
+.z-erp li b{font-size:22px}
+.z-team{align-items:center}
+.z-team h2{margin-bottom:30px}.z-team img{margin-bottom:0}
+.z-line{gap:34px;justify-content:center}
+.z-line::before{bottom:16px}
+.z-line li{padding-bottom:0}
+.np main .z-line h3{font-size:clamp(22px,2vw,28px)}
+.z-ai .z-btn{margin-top:32px}
+.z-svc details>div{padding:0 0 18px}
+.z-svc details a{display:flex;align-items:center;min-height:44px;color:var(--doux)}
+.z-svc details a:hover,.z-svc details a:focus-visible{color:var(--citron)}
+.z-svc summary b{font-size:21px}
+.z-offers p{margin-bottom:26px}
+.z-contact .z-coord{margin-top:30px}
